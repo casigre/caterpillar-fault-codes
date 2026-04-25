@@ -1,0 +1,6730 @@
+[
+  {
+    "code": "E1",
+    "description": "Engine Oil Filter Restriction Derate"
+  },
+  {
+    "code": "E2",
+    "description": "Engine Oil Filter Restriction Shutdown"
+  },
+  {
+    "code": "E3",
+    "description": "Engine Overspeed Derate"
+  },
+  {
+    "code": "E4",
+    "description": "Engine Overspeed Shutdown"
+  },
+  {
+    "code": "E5",
+    "description": "Fuel Filter Restriction Derate"
+  },
+  {
+    "code": "E6",
+    "description": "Fuel Filter Restriction Shutdown"
+  },
+  {
+    "code": "E7",
+    "description": "High Aftercooler Temperature Derate"
+  },
+  {
+    "code": "E8",
+    "description": "High Aftercooler Temperature Shutdown"
+  },
+  {
+    "code": "E9",
+    "description": "High Altitude Derate"
+  },
+  {
+    "code": "E10",
+    "description": "High Altitude Shutdown"
+  },
+  {
+    "code": "E11",
+    "description": "High Altitude Warning"
+  },
+  {
+    "code": "E12",
+    "description": "High Crankcase Pressure Derate"
+  },
+  {
+    "code": "E13",
+    "description": "High Crankcase Pressure Shutdown"
+  },
+  {
+    "code": "E15",
+    "description": "High Engine Coolant Temperature Derate"
+  },
+  {
+    "code": "E16",
+    "description": "High Engine Coolant Temperature Shutdown"
+  },
+  {
+    "code": "E17",
+    "description": "High Engine Coolant Temperature Warning"
+  },
+  {
+    "code": "E18",
+    "description": "High Engine Oil Temperature Derate"
+  },
+  {
+    "code": "E19",
+    "description": "High Engine Oil Temperature Shutdown"
+  },
+  {
+    "code": "E20",
+    "description": "High Engine Oil Temperature Warning"
+  },
+  {
+    "code": "E21",
+    "description": "High Exhaust Temperature Derate"
+  },
+  {
+    "code": "E22",
+    "description": "High Exhaust Temperature Shutdown"
+  },
+  {
+    "code": "E23",
+    "description": "High Hydraulic Oil Temperature Derate"
+  },
+  {
+    "code": "E24",
+    "description": "High Hydraulic Oil Temperature Shutdown"
+  },
+  {
+    "code": "E25",
+    "description": "High Inlet Air Temperature Derate"
+  },
+  {
+    "code": "E26",
+    "description": "High Inlet Air Temperature Shutdown"
+  },
+  {
+    "code": "E27",
+    "description": "High Inlet Air Temperature Warning"
+  },
+  {
+    "code": "E28",
+    "description": "High Transmission Oil Temperature Derate"
+  },
+  {
+    "code": "E29",
+    "description": "High Transmission Oil Temperature Shutdown"
+  },
+  {
+    "code": "E30",
+    "description": "High Transmission Oil Temperature Warning"
+  },
+  {
+    "code": "E31",
+    "description": "Inlet Air Restriction Derate"
+  },
+  {
+    "code": "E32",
+    "description": "Inlet Air Restriction Shutdown"
+  },
+  {
+    "code": "E33",
+    "description": "Loss of Coolant Flow Derate"
+  },
+  {
+    "code": "E34",
+    "description": "Loss of Coolant Flow Shutdown"
+  },
+  {
+    "code": "E35",
+    "description": "Loss of Coolant Flow Warning"
+  },
+  {
+    "code": "E36",
+    "description": "Low Coolant Temperature Derate"
+  },
+  {
+    "code": "E37",
+    "description": "Low Coolant Temperature Shutdown"
+  },
+  {
+    "code": "E38",
+    "description": "Low Coolant Temperature Warning"
+  },
+  {
+    "code": "E39",
+    "description": "Low Engine Oil Pressure Derate"
+  },
+  {
+    "code": "E40",
+    "description": "Low Engine Oil Pressure Shutdown"
+  },
+  {
+    "code": "E41",
+    "description": "Low System Voltage Derate"
+  },
+  {
+    "code": "E42",
+    "description": "Low System Voltage Shutdown"
+  },
+  {
+    "code": "E43",
+    "description": "Low System Voltage Warning"
+  },
+  {
+    "code": "E44",
+    "description": "Low Transmission Oil Pressure Derate"
+  },
+  {
+    "code": "E45",
+    "description": "Low Transmission Oil Pressure Shutdown"
+  },
+  {
+    "code": "E46",
+    "description": "Low Transmission Oil Pressure Warning"
+  },
+  {
+    "code": "E47",
+    "description": "Transmission Abuse Warning"
+  },
+  {
+    "code": "E48",
+    "description": "Backup ECM Took Control"
+  },
+  {
+    "code": "E49",
+    "description": "Coasting in Neutral Warning"
+  },
+  {
+    "code": "E50",
+    "description": "High System Voltage Warning"
+  },
+  {
+    "code": "E51",
+    "description": "Low Fuel Pressure Derate"
+  },
+  {
+    "code": "E52",
+    "description": "Low Fuel Pressure Shutdown"
+  },
+  {
+    "code": "E53",
+    "description": "Low Fuel Pressure Warning"
+  },
+  {
+    "code": "E54",
+    "description": "High Fuel Temperature Derate"
+  },
+  {
+    "code": "E55",
+    "description": "High Fuel Temperature Shutdown"
+  },
+  {
+    "code": "E56",
+    "description": "High Fuel Temperature Warning"
+  },
+  {
+    "code": "E57",
+    "description": "Low Engine Coolant Level Derate"
+  },
+  {
+    "code": "E58",
+    "description": "Low Engine Coolant Level Shutdown"
+  },
+  {
+    "code": "E59",
+    "description": "Low Engine Coolant Level Warning"
+  },
+  {
+    "code": "E60",
+    "description": "Hydrocarbon Filter Change Due"
+  },
+  {
+    "code": "E61",
+    "description": "Hydrocarbon Filter Change 100 Hours Overdue"
+  },
+  {
+    "code": "E62",
+    "description": "Low Hydrocarbon Level"
+  },
+  {
+    "code": "E63",
+    "description": "Out of Hydrocarbon"
+  },
+  {
+    "code": "E64",
+    "description": "Low Hydrocarbon Pressure"
+  },
+  {
+    "code": "E65",
+    "description": "High Hydrocarbon Pressure"
+  },
+  {
+    "code": "E66",
+    "description": "Hydrocarbon Leak"
+  },
+  {
+    "code": "E67",
+    "description": "Plugged Hydrocarbon Injector"
+  },
+  {
+    "code": "E68",
+    "description": "High Catalyst Temperature"
+  },
+  {
+    "code": "E69",
+    "description": "Insufficient Hydrocarbon Injected"
+  },
+  {
+    "code": "E70",
+    "description": "Incorrect Number of Hydrocarbon Injectors"
+  },
+  {
+    "code": "E71",
+    "description": "Oil Level Add Mark"
+  },
+  {
+    "code": "E72",
+    "description": "Oil Level Low Mark"
+  },
+  {
+    "code": "E73",
+    "description": "High Oil Filter Differential Pressure"
+  },
+  {
+    "code": "E74",
+    "description": "Oil Filter Differential Pressure Very High"
+  },
+  {
+    "code": "E75",
+    "description": "Hydrocarbon Pump Motor Overheated"
+  },
+  {
+    "code": "E76",
+    "description": "Rotor Height Not Attained"
+  },
+  {
+    "code": "E77",
+    "description": "Differential (axle) Filter Restriction"
+  },
+  {
+    "code": "E78",
+    "description": "Blade Pitch not Zeroed"
+  },
+  {
+    "code": "E79",
+    "description": "Low Machine Speed for Cruise Control"
+  },
+  {
+    "code": "E80",
+    "description": "Low Engine Speed for Cruise Control"
+  },
+  {
+    "code": "E81",
+    "description": "Incorrect Gear for Cruise Control"
+  },
+  {
+    "code": "E82",
+    "description": "Operator Shift Settings Not Saved"
+  },
+  {
+    "code": "E83",
+    "description": "Transmission Overspeed"
+  },
+  {
+    "code": "E84",
+    "description": "Machine Overspeed Warning"
+  },
+  {
+    "code": "E85",
+    "description": "Engine Shutdown Overridden"
+  },
+  {
+    "code": "E86",
+    "description": "High Left Front Brake Oil Temperature"
+  },
+  {
+    "code": "E87",
+    "description": "High Right Front Brake Oil Temperature"
+  },
+  {
+    "code": "E88",
+    "description": "High Left Rear Brake Oil Temperature"
+  },
+  {
+    "code": "E89",
+    "description": "High Right Rear Brake Oil Temperature"
+  },
+  {
+    "code": "E90",
+    "description": "High Differential (axle) Oil Temperature"
+  },
+  {
+    "code": "E91",
+    "description": "High Differential (axle) Oil Pressure"
+  },
+  {
+    "code": "E92",
+    "description": "Boost Pressure Above Normal Range"
+  },
+  {
+    "code": "E93",
+    "description": "Boost Pressure Below Normal Range"
+  },
+  {
+    "code": "E94",
+    "description": "Axle Protection Derate"
+  },
+  {
+    "code": "E95",
+    "description": "Fuel Filter Restriction Warning"
+  },
+  {
+    "code": "E96",
+    "description": "High Fuel Pressure"
+  },
+  {
+    "code": "E97",
+    "description": "Engine Derate Overridden"
+  },
+  {
+    "code": "E98",
+    "description": "Engine Pre-lube Override"
+  },
+  {
+    "code": "E99",
+    "description": "Engine Oil Filter Restriction Warning"
+  },
+  {
+    "code": "E100",
+    "description": "Low Engine Oil Pressure Warning"
+  },
+  {
+    "code": "E101",
+    "description": "High Crankcase Pressure Warning"
+  },
+  {
+    "code": "E102",
+    "description": "Module Internal Under Temperature"
+  },
+  {
+    "code": "E103",
+    "description": "Module Internal Over Temperature"
+  },
+  {
+    "code": "E104",
+    "description": "CMRs from GPS Reference"
+  },
+  {
+    "code": "E105",
+    "description": "Turbo Turbine Inlet Air Temperature High"
+  },
+  {
+    "code": "E106",
+    "description": "High Front Brake Oil Temperature"
+  },
+  {
+    "code": "E107",
+    "description": "High Rear Brake Oil Temperature"
+  },
+  {
+    "code": "E108",
+    "description": "Machine Upshift To Prevent Engine Overspeed"
+  },
+  {
+    "code": "E109",
+    "description": "Draft Setpoint Switch Depressed"
+  },
+  {
+    "code": "E110",
+    "description": "Invalid Event"
+  },
+  {
+    "code": "E111",
+    "description": "Metal Particle Warning"
+  },
+  {
+    "code": "E112",
+    "description": "Metal Particle Shutdown"
+  },
+  {
+    "code": "E113",
+    "description": "High Transmission Oil Pressure"
+  },
+  {
+    "code": "E114",
+    "description": "Aftertreatment #1 Diesel Exhaust Fluid Dosing Unit Input Lines Not Purged"
+  },
+  {
+    "code": "E116",
+    "description": "Powertrain Filter Bypass Switch Closed"
+  },
+  {
+    "code": "E117",
+    "description": "High Main Hydraulic Pump Pressure"
+  },
+  {
+    "code": "E118",
+    "description": "High Tilt Hydraulic Pump Pressure"
+  },
+  {
+    "code": "E119",
+    "description": "Low Fuel Level"
+  },
+  {
+    "code": "E120",
+    "description": "Jacket Water Temperature High Warning"
+  },
+  {
+    "code": "E121",
+    "description": "Jacket Water Temperature High Derate"
+  },
+  {
+    "code": "E122",
+    "description": "Jacket Water Temperature High Shutdown"
+  },
+  {
+    "code": "E123",
+    "description": "Jacket Water to Engine Oil Temperature Low Warning"
+  },
+  {
+    "code": "E124",
+    "description": "Jacket Water to Engine Oil Temperature Low Shutdown"
+  },
+  {
+    "code": "E125",
+    "description": "Engine Oil Pressure High Warning"
+  },
+  {
+    "code": "E126",
+    "description": "Engine Oil Pressure High Shutdown"
+  },
+  {
+    "code": "E127",
+    "description": "Engine Oil Filter Differential Pressure Low Warning"
+  },
+  {
+    "code": "E128",
+    "description": "Engine Oil Filter Differential Pressure Low Shutdown"
+  },
+  {
+    "code": "E129",
+    "description": "Engine Oil Filter Differential Pressure High Warning"
+  },
+  {
+    "code": "E130",
+    "description": "Engine Oil Filter Differential Pressure High Shutdown"
+  },
+  {
+    "code": "E131",
+    "description": "Jacket Water Level Low Warning"
+  },
+  {
+    "code": "E132",
+    "description": "Jacket Water Level Low Shutdown"
+  },
+  {
+    "code": "E133",
+    "description": "Low Jacket Water Pressure Warning"
+  },
+  {
+    "code": "E134",
+    "description": "Low Jacket Water Pressure Derate"
+  },
+  {
+    "code": "E135",
+    "description": "Low Jacket Water Pressure Shutdown"
+  },
+  {
+    "code": "E136",
+    "description": "No GPS Position Data"
+  },
+  {
+    "code": "E137",
+    "description": "Left Extender Lost Flame Detection"
+  },
+  {
+    "code": "E138",
+    "description": "Left Extender No Flame Detection"
+  },
+  {
+    "code": "E139",
+    "description": "Left Extender Failure to Reach Temperature"
+  },
+  {
+    "code": "E140",
+    "description": "Left Extender Unexpected Flame Detection"
+  },
+  {
+    "code": "E141",
+    "description": "Left Main Lost Flame Detection"
+  },
+  {
+    "code": "E142",
+    "description": "Left Main No Flame Detection"
+  },
+  {
+    "code": "E143",
+    "description": "Left Main Failure to Reach Temperature"
+  },
+  {
+    "code": "E144",
+    "description": "Left Main Unexpected Flame Detection"
+  },
+  {
+    "code": "E145",
+    "description": "Right Extender Lost Flame Detection"
+  },
+  {
+    "code": "E146",
+    "description": "Right Extender No Flame Detection"
+  },
+  {
+    "code": "E147",
+    "description": "Right Extender Failure to Reach Temperature"
+  },
+  {
+    "code": "E148",
+    "description": "Right Extender Unexpected Flame Detection"
+  },
+  {
+    "code": "E149",
+    "description": "Right Main Lost Flame Detection"
+  },
+  {
+    "code": "E150",
+    "description": "Right Main No Flame Detection"
+  },
+  {
+    "code": "E151",
+    "description": "Right Main Failure to Reach Temperature"
+  },
+  {
+    "code": "E152",
+    "description": "Right Main Unexpected Flame Detection"
+  },
+  {
+    "code": "E153",
+    "description": "High Speed Directional Shift"
+  },
+  {
+    "code": "E154",
+    "description": "Low Torque Converter Oil Temperature"
+  },
+  {
+    "code": "E155",
+    "description": "High Torque Converter Oil Temperature"
+  },
+  {
+    "code": "E156",
+    "description": "Excessive Sustained Third Gear Operation"
+  },
+  {
+    "code": "E157",
+    "description": "Engine Failure to Start"
+  },
+  {
+    "code": "E158",
+    "description": "Low Gas Pressure Start Inhibit"
+  },
+  {
+    "code": "E159",
+    "description": "Closed Circuit Breather"
+  },
+  {
+    "code": "E160",
+    "description": "Low Gas Pressure"
+  },
+  {
+    "code": "E161",
+    "description": "High Intake Manifold Air Pressure"
+  },
+  {
+    "code": "E162",
+    "description": "High Boost Pressure"
+  },
+  {
+    "code": "E163",
+    "description": "Engine Spitback"
+  },
+  {
+    "code": "E164",
+    "description": "High Injector Actuation Pressure"
+  },
+  {
+    "code": "E165",
+    "description": "Injector Actuation Pressure System Fault"
+  },
+  {
+    "code": "E166",
+    "description": "Radiator Cleanout Door Opened with Engine Running"
+  },
+  {
+    "code": "E167",
+    "description": "Machine Driven with Rear Axle Pivot Locked"
+  },
+  {
+    "code": "E168",
+    "description": "Invalid Event"
+  },
+  {
+    "code": "E169",
+    "description": "Engine Oil Maintenance Required"
+  },
+  {
+    "code": "E170",
+    "description": "Fuel Filter Change Required"
+  },
+  {
+    "code": "E171",
+    "description": "Low Engine Oil Level"
+  },
+  {
+    "code": "E172",
+    "description": "High Air Filter Restriction"
+  },
+  {
+    "code": "E173",
+    "description": "High Exhaust Temperature Warning"
+  },
+  {
+    "code": "E174",
+    "description": "Low Expansion Tank Fluid Level"
+  },
+  {
+    "code": "E175",
+    "description": "External Derate Requested"
+  },
+  {
+    "code": "E176",
+    "description": "High Starting Air Pressure"
+  },
+  {
+    "code": "E177",
+    "description": "Low Starting Air Pressure"
+  },
+  {
+    "code": "E178",
+    "description": "Low Fuel Temperature"
+  },
+  {
+    "code": "E179",
+    "description": "Alternator Not Charging"
+  },
+  {
+    "code": "E180",
+    "description": "Auto Lube Distribution Line Plugged"
+  },
+  {
+    "code": "E181",
+    "description": "Limited Mobility Mode"
+  },
+  {
+    "code": "E182",
+    "description": "Suction Valve Off"
+  },
+  {
+    "code": "E183",
+    "description": "High Pressure Oil Line Broken"
+  },
+  {
+    "code": "E184",
+    "description": "High Pressure Fuel Line Broken"
+  },
+  {
+    "code": "E185",
+    "description": "Low Seawater Outlet Pressure"
+  },
+  {
+    "code": "E186",
+    "description": "Low Inlet Air Temperature"
+  },
+  {
+    "code": "E187",
+    "description": "Diagnostic Event"
+  },
+  {
+    "code": "E188",
+    "description": "Parking Brake not actuated by Service Brake Pedal"
+  },
+  {
+    "code": "E189",
+    "description": "Excess Oil Mist in Crankcase"
+  },
+  {
+    "code": "E190",
+    "description": "Engine Overspeed Warning"
+  },
+  {
+    "code": "E191",
+    "description": "Boom Raise Limit Reached Due to Machine In Motion"
+  },
+  {
+    "code": "E192",
+    "description": "Steering System Malfunction"
+  },
+  {
+    "code": "E193",
+    "description": "Boom Raise Limit Reached Due to Park Brake Not Engaged"
+  },
+  {
+    "code": "E194",
+    "description": "High Exhaust Temperature"
+  },
+  {
+    "code": "E195",
+    "description": "Conflicting Travel Pedal Switches Information"
+  },
+  {
+    "code": "E196",
+    "description": "Conflicting Attachment Pedal Switches Information"
+  },
+  {
+    "code": "E197",
+    "description": "High Engine Oil Temperature"
+  },
+  {
+    "code": "E198",
+    "description": "Low Fuel Pressure"
+  },
+  {
+    "code": "E199",
+    "description": "Low Coolant Temperature"
+  },
+  {
+    "code": "E200",
+    "description": "Continuous Cylinder Misfire"
+  },
+  {
+    "code": "E201",
+    "description": "Cylinder #1 Intermittent Misfire"
+  },
+  {
+    "code": "E202",
+    "description": "Cylinder #2 Intermittent Misfire"
+  },
+  {
+    "code": "E203",
+    "description": "Cylinder #3 Intermittent Misfire"
+  },
+  {
+    "code": "E204",
+    "description": "Cylinder #4 Intermittent Misfire"
+  },
+  {
+    "code": "E205",
+    "description": "Cylinder #5 Intermittent Misfire"
+  },
+  {
+    "code": "E206",
+    "description": "Cylinder #6 Intermittent Misfire"
+  },
+  {
+    "code": "E207",
+    "description": "Cylinder #7 Intermittent Misfire"
+  },
+  {
+    "code": "E208",
+    "description": "Cylinder #8 Intermittent Misfire"
+  },
+  {
+    "code": "E209",
+    "description": "Cylinder #9 Intermittent Misfire"
+  },
+  {
+    "code": "E210",
+    "description": "Cylinder #10 Intermittent Misfire"
+  },
+  {
+    "code": "E211",
+    "description": "Cylinder #11 Intermittent Misfire"
+  },
+  {
+    "code": "E212",
+    "description": "Cylinder #12 Intermittent Misfire"
+  },
+  {
+    "code": "E213",
+    "description": "Cylinder #13 Intermittent Misfire"
+  },
+  {
+    "code": "E214",
+    "description": "Cylinder #14 Intermittent Misfire"
+  },
+  {
+    "code": "E215",
+    "description": "Cylinder #15 Intermittent Misfire"
+  },
+  {
+    "code": "E216",
+    "description": "Cylinder #16 Intermittent Misfire"
+  },
+  {
+    "code": "E217",
+    "description": "Low Diesel Fuel Pressure"
+  },
+  {
+    "code": "E218",
+    "description": "High Diesel Fuel Pressure"
+  },
+  {
+    "code": "E219",
+    "description": "Low Diesel Fuel Differential Pressure"
+  },
+  {
+    "code": "E220",
+    "description": "High Diesel Fuel Temperature"
+  },
+  {
+    "code": "E221",
+    "description": "Low Gas Supply Pressure"
+  },
+  {
+    "code": "E222",
+    "description": "High Gas Supply Pressure"
+  },
+  {
+    "code": "E223",
+    "description": "High Gas Temperature"
+  },
+  {
+    "code": "E224",
+    "description": "High Jacket Water Inlet Pressure"
+  },
+  {
+    "code": "E225",
+    "description": "Engine Overcrank"
+  },
+  {
+    "code": "E226",
+    "description": "Driven Equipment Not Ready"
+  },
+  {
+    "code": "E227",
+    "description": "Insufficient Boost"
+  },
+  {
+    "code": "E228",
+    "description": "Low Jacket Water Outlet Pressure"
+  },
+  {
+    "code": "E229",
+    "description": "Fuel Energy Content Setting Low"
+  },
+  {
+    "code": "E230",
+    "description": "Fuel Energy Content Setting High"
+  },
+  {
+    "code": "E231",
+    "description": "Fuel Quality Out of Range"
+  },
+  {
+    "code": "E232",
+    "description": "High Fuel/Water Separator Water Level"
+  },
+  {
+    "code": "E233",
+    "description": "Low Engine Pre-Lube Pressure"
+  },
+  {
+    "code": "E234",
+    "description": "Low Auto Lube Grease Level"
+  },
+  {
+    "code": "E235",
+    "description": "Low Hydraulic Oil Level"
+  },
+  {
+    "code": "E236",
+    "description": "Return Hydraulic Oil Filter Plugged"
+  },
+  {
+    "code": "E237",
+    "description": "Machine Overloaded"
+  },
+  {
+    "code": "E238",
+    "description": "Low Jacket Water Inlet Pressure"
+  },
+  {
+    "code": "E239",
+    "description": "Left Rear Parking Brake Dragging"
+  },
+  {
+    "code": "E240",
+    "description": "Right Rear Parking Brake Dragging"
+  },
+  {
+    "code": "E241",
+    "description": "Abnormal Engine Fan System Operation"
+  },
+  {
+    "code": "E242",
+    "description": "Engine Overload"
+  },
+  {
+    "code": "E243",
+    "description": "High Left Turbo Turbine Outlet Temperature"
+  },
+  {
+    "code": "E244",
+    "description": "High Right Turbo Turbine Outlet Temperature"
+  },
+  {
+    "code": "E245",
+    "description": "High Right Turbo Turbine Inlet Temperature"
+  },
+  {
+    "code": "E246",
+    "description": "High Left Turbo Turbine Inlet Temperature"
+  },
+  {
+    "code": "E247",
+    "description": "Low Left Turbo Turbine Outlet Temperature"
+  },
+  {
+    "code": "E248",
+    "description": "Low Right Turbo Turbine Outlet Temperature"
+  },
+  {
+    "code": "E249",
+    "description": "Low Right Turbo Turbine Inlet Temperature"
+  },
+  {
+    "code": "E250",
+    "description": "Low Left Turbo Turbine Inlet Temperature"
+  },
+  {
+    "code": "E251",
+    "description": "High Raw Water Temperature"
+  },
+  {
+    "code": "E252",
+    "description": "Loss of Key Table Information"
+  },
+  {
+    "code": "E253",
+    "description": "Detonation Derate Requested"
+  },
+  {
+    "code": "E254",
+    "description": "No Detonation Derate Action Taken"
+  },
+  {
+    "code": "E255",
+    "description": "Diagnostic Reset"
+  },
+  {
+    "code": "E256",
+    "description": "Steering Output Detected in Wrong Direction"
+  },
+  {
+    "code": "E257",
+    "description": "Steering Output Detected with No Command Given"
+  },
+  {
+    "code": "E258",
+    "description": "No steering detected with command given"
+  },
+  {
+    "code": "E259",
+    "description": "Excessive steering system command Error"
+  },
+  {
+    "code": "E260",
+    "description": "High Boom Position"
+  },
+  {
+    "code": "E261",
+    "description": "High Quick Coupler Pressure"
+  },
+  {
+    "code": "E262",
+    "description": "Low Quick Coupler Pressure"
+  },
+  {
+    "code": "E263",
+    "description": "Low Main Pump Pressure"
+  },
+  {
+    "code": "E264",
+    "description": "Emergency Stop Activated"
+  },
+  {
+    "code": "E265",
+    "description": "User Defined Shutdown"
+  },
+  {
+    "code": "E266",
+    "description": "Low Hydrax Oil Pressure"
+  },
+  {
+    "code": "E267",
+    "description": "High Gas Fuel Pressure"
+  },
+  {
+    "code": "E268",
+    "description": "Unexpected Engine Shutdown"
+  },
+  {
+    "code": "E269",
+    "description": "Customer Shutdown Requested"
+  },
+  {
+    "code": "E270",
+    "description": "Driven Equipment Shutdown Requested"
+  },
+  {
+    "code": "E271",
+    "description": "User Defined Switch Active"
+  },
+  {
+    "code": "E272",
+    "description": "Inlet Air Restriction Warning"
+  },
+  {
+    "code": "E273",
+    "description": "Machine operation attempted using an invalid key"
+  },
+  {
+    "code": "E274",
+    "description": "Security override used"
+  },
+  {
+    "code": "E275",
+    "description": "Engine #2 (Slave) Not Running"
+  },
+  {
+    "code": "E276",
+    "description": "Engine #2 (Slave) Runing with Engine #1 (Master) Not Running"
+  },
+  {
+    "code": "E277",
+    "description": "Engine-to-Engine Power Balance Not Achieved"
+  },
+  {
+    "code": "E278",
+    "description": "High Exhaust Differential Temperature"
+  },
+  {
+    "code": "E279",
+    "description": "High Aftercooler Temperature Warning"
+  },
+  {
+    "code": "E280",
+    "description": "Engine Control Switch (ECS) Not in Automatic"
+  },
+  {
+    "code": "E281",
+    "description": "Steering Hydraulic Oil Filter Restricted"
+  },
+  {
+    "code": "E282",
+    "description": "Implement Hydraulic Oil Filter Restricted"
+  },
+  {
+    "code": "E283",
+    "description": "Low Hydraulic Charge Pressure"
+  },
+  {
+    "code": "E284",
+    "description": "Low Brake Accumulator Pressure"
+  },
+  {
+    "code": "E285",
+    "description": "Low Left Track Tension Accumulator Pressure"
+  },
+  {
+    "code": "E286",
+    "description": "Low Right Track Tension Accumulator Pressure"
+  },
+  {
+    "code": "E287",
+    "description": "High Left Track Tension Accumulator Pressure"
+  },
+  {
+    "code": "E288",
+    "description": "High Right Track Tension Accumulator Pressure"
+  },
+  {
+    "code": "E289",
+    "description": "Low System Air Pressure"
+  },
+  {
+    "code": "E290",
+    "description": "High System Air Pressure"
+  },
+  {
+    "code": "E291",
+    "description": "Shifted into Park at High Speed"
+  },
+  {
+    "code": "E292",
+    "description": "Rear Power Take Off (PTO) Overspeed"
+  },
+  {
+    "code": "E293",
+    "description": "Low Steering Oil Flow"
+  },
+  {
+    "code": "E294",
+    "description": "Impending Brake Application"
+  },
+  {
+    "code": "E295",
+    "description": "Plugged Auger Filter"
+  },
+  {
+    "code": "E296",
+    "description": "Implement Controls Not in Neutral Position"
+  },
+  {
+    "code": "E297",
+    "description": "Blade Float Hydraulic System Failure"
+  },
+  {
+    "code": "E298",
+    "description": "Work Lights On With Key Switch Off"
+  },
+  {
+    "code": "E299",
+    "description": "Road Lights On With Key Switch Off"
+  },
+  {
+    "code": "E300",
+    "description": "Machine Operated with Auto Lube Disabled"
+  },
+  {
+    "code": "E301",
+    "description": "Cylinder #1 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E302",
+    "description": "Cylinder #2 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E303",
+    "description": "Cylinder #3 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E304",
+    "description": "Cylinder #4 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E305",
+    "description": "Cylinder #5 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E306",
+    "description": "Cylinder #6 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E307",
+    "description": "Cylinder #7 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E308",
+    "description": "Cylinder #8 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E309",
+    "description": "Cylinder #9 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E310",
+    "description": "Cylinder #10 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E311",
+    "description": "Cylinder #11 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E312",
+    "description": "Cylinder #12 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E313",
+    "description": "Cylinder #13 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E314",
+    "description": "Cylinder #14 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E315",
+    "description": "Cylinder #15 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E316",
+    "description": "Cylinder #16 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E317",
+    "description": "Cylinder #17 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E318",
+    "description": "Cylinder #18 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E319",
+    "description": "Cylinder #19 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E320",
+    "description": "Cylinder #20 Gas Admission Valve (GAV) Stuck Open"
+  },
+  {
+    "code": "E321",
+    "description": "High Right Exhaust Temperature"
+  },
+  {
+    "code": "E322",
+    "description": "High Left Exhaust Temperature"
+  },
+  {
+    "code": "E323",
+    "description": "Low Left Exhaust Temperature"
+  },
+  {
+    "code": "E324",
+    "description": "Low Right Exhaust Temperature"
+  },
+  {
+    "code": "E325",
+    "description": "High Exhaust Stack Temperature"
+  },
+  {
+    "code": "E326",
+    "description": "Low Transmission Latching Pressure"
+  },
+  {
+    "code": "E327",
+    "description": "Low Output Transfer Gear  Pressure"
+  },
+  {
+    "code": "E328",
+    "description": "Output Transfer Gear  Filter Plugged"
+  },
+  {
+    "code": "E329",
+    "description": "Transmission Filter Plugged"
+  },
+  {
+    "code": "E330",
+    "description": "Transmission Output Speed Mismatch"
+  },
+  {
+    "code": "E331",
+    "description": "Manual Transmission Override Activated"
+  },
+  {
+    "code": "E332",
+    "description": "Excess Water in the intake air manifold"
+  },
+  {
+    "code": "E333",
+    "description": "High Auto Lube Pressure"
+  },
+  {
+    "code": "E334",
+    "description": "Low Auto Lube Pressure"
+  },
+  {
+    "code": "E335",
+    "description": "Low Swing Brake Pilot Pressure"
+  },
+  {
+    "code": "E336",
+    "description": "Low Travel Brake Pilot Pressure"
+  },
+  {
+    "code": "E337",
+    "description": "High Engine Oil to Engine Coolant Differential Temperature"
+  },
+  {
+    "code": "E338",
+    "description": "Swing Requested with Swing Brake On"
+  },
+  {
+    "code": "E339",
+    "description": "Travel Requested with Travel Brake On"
+  },
+  {
+    "code": "E340",
+    "description": "Implement Lever Movement aborted the autodig cycle"
+  },
+  {
+    "code": "E341",
+    "description": "Low lift cylinder pressure aborted the autodig cycle"
+  },
+  {
+    "code": "E342",
+    "description": "Low Torque converter output torque aborted autodig cycle"
+  },
+  {
+    "code": "E343",
+    "description": "High Ground Speed aborted the autodig cycle"
+  },
+  {
+    "code": "E344",
+    "description": "Maximum autodig cycle time exceeded"
+  },
+  {
+    "code": "E345",
+    "description": "Lift Function Lever not in hold position on startup"
+  },
+  {
+    "code": "E346",
+    "description": "Tilt Function Lever not in hold position on startup"
+  },
+  {
+    "code": "E347",
+    "description": "3rd Function Lever not in hold position on startup"
+  },
+  {
+    "code": "E348",
+    "description": "4th Function Lever not in hold position on startup"
+  },
+  {
+    "code": "E349",
+    "description": "Lift linkage movement detected with no command given"
+  },
+  {
+    "code": "E350",
+    "description": "Tilt linkage movement detected with no command given"
+  },
+  {
+    "code": "E351",
+    "description": "Lift linkage movement detected in wrong direction"
+  },
+  {
+    "code": "E352",
+    "description": "Tilt linkage movement detected in wrong direction"
+  },
+  {
+    "code": "E353",
+    "description": "Machine Configuration Changed"
+  },
+  {
+    "code": "E354",
+    "description": "Low Fan Pump Pressure"
+  },
+  {
+    "code": "E355",
+    "description": "High Left Turbine Speed"
+  },
+  {
+    "code": "E356",
+    "description": "High Inlet Air Pressure"
+  },
+  {
+    "code": "E357",
+    "description": "Low Inlet Air Pressure"
+  },
+  {
+    "code": "E358",
+    "description": "Engine Underspeed"
+  },
+  {
+    "code": "E359",
+    "description": "Maximum Blade Tilt Position Exceeded"
+  },
+  {
+    "code": "E360",
+    "description": "Low Engine Oil Pressure"
+  },
+  {
+    "code": "E361",
+    "description": "High Engine Coolant Temperature"
+  },
+  {
+    "code": "E362",
+    "description": "Engine Overspeed"
+  },
+  {
+    "code": "E363",
+    "description": "High Fuel Supply Temperature"
+  },
+  {
+    "code": "E364",
+    "description": "Low Prechamber Fuel Pressure"
+  },
+  {
+    "code": "E365",
+    "description": "High Prechamber Fuel Pressure"
+  },
+  {
+    "code": "E366",
+    "description": "Low Main Chamber Fuel Pressure"
+  },
+  {
+    "code": "E367",
+    "description": "High Main Chamber Fuel Pressure"
+  },
+  {
+    "code": "E368",
+    "description": "High Inlet Air Temperature"
+  },
+  {
+    "code": "E369",
+    "description": "Engine Stall Condition"
+  },
+  {
+    "code": "E370",
+    "description": "Screed Material Height Sensor Changed during Operation"
+  },
+  {
+    "code": "E371",
+    "description": "Operator Station Selection Changed while Machine in Motion"
+  },
+  {
+    "code": "E372",
+    "description": "Machine Operating in Open Loop"
+  },
+  {
+    "code": "E373",
+    "description": "Machine Not Stopped in Allotted Time"
+  },
+  {
+    "code": "E374",
+    "description": "Feeder Switches in Manual Position at Start Up"
+  },
+  {
+    "code": "E375",
+    "description": "Prohibited Maneuver"
+  },
+  {
+    "code": "E376",
+    "description": "Gear Change with Propel Lever Not in Neutral"
+  },
+  {
+    "code": "E377",
+    "description": "250 Hour Maintenance Due"
+  },
+  {
+    "code": "E378",
+    "description": "500 Hour Maintenance Due"
+  },
+  {
+    "code": "E379",
+    "description": "1000 Hour Maintenance Due"
+  },
+  {
+    "code": "E380",
+    "description": "2000 Hour Maintenance Due"
+  },
+  {
+    "code": "E381",
+    "description": "3000 Hour Maintenance Due"
+  },
+  {
+    "code": "E382",
+    "description": "6000 Hour Maintenance Due"
+  },
+  {
+    "code": "E383",
+    "description": "User Defined Maintenance Due"
+  },
+  {
+    "code": "E384",
+    "description": "Left Air Inlet Restriction"
+  },
+  {
+    "code": "E385",
+    "description": "Right Air Inlet Restriction"
+  },
+  {
+    "code": "E386",
+    "description": "Low Engine Coolant or Engine Oil Level"
+  },
+  {
+    "code": "E387",
+    "description": "Excessive Track Slip"
+  },
+  {
+    "code": "E388",
+    "description": "Access Platform Not Compatible"
+  },
+  {
+    "code": "E389",
+    "description": "Plugged Elevator Oil Filter"
+  },
+  {
+    "code": "E390",
+    "description": "Fuel Filter Restriction"
+  },
+  {
+    "code": "E391",
+    "description": "Inlet Air Restriction"
+  },
+  {
+    "code": "E392",
+    "description": "Downshift Suspended"
+  },
+  {
+    "code": "E393",
+    "description": "High Inlet #2 Air Temperature"
+  },
+  {
+    "code": "E394",
+    "description": "High Boost Pressure #2"
+  },
+  {
+    "code": "E395",
+    "description": "Transmission Stall Condition"
+  },
+  {
+    "code": "E396",
+    "description": "High Fuel Rail Pressure"
+  },
+  {
+    "code": "E397",
+    "description": "High Fuel Rail #2 Pressure"
+  },
+  {
+    "code": "E398",
+    "description": "Low Fuel Rail Pressure"
+  },
+  {
+    "code": "E399",
+    "description": "Low Fuel Rail #2 Pressure"
+  },
+  {
+    "code": "E400",
+    "description": "Ground Speed Too High for Park Brake Engagement"
+  },
+  {
+    "code": "E401",
+    "description": "Cylinder #1 Detonation"
+  },
+  {
+    "code": "E402",
+    "description": "Cylinder #2 Detonation"
+  },
+  {
+    "code": "E403",
+    "description": "Cylinder #3 Detonation"
+  },
+  {
+    "code": "E404",
+    "description": "Cylinder #4 Detonation"
+  },
+  {
+    "code": "E405",
+    "description": "Cylinder #5 Detonation"
+  },
+  {
+    "code": "E406",
+    "description": "Cylinder #6 Detonation"
+  },
+  {
+    "code": "E407",
+    "description": "Cylinder #7 Detonation"
+  },
+  {
+    "code": "E408",
+    "description": "Cylinder #8 Detonation"
+  },
+  {
+    "code": "E409",
+    "description": "Cylinder #9 Detonation"
+  },
+  {
+    "code": "E410",
+    "description": "Cylinder #10 Detonation"
+  },
+  {
+    "code": "E411",
+    "description": "Cylinder #11 Detonation"
+  },
+  {
+    "code": "E412",
+    "description": "Cylinder #12 Detonation"
+  },
+  {
+    "code": "E413",
+    "description": "Cylinder #13 Detonation"
+  },
+  {
+    "code": "E414",
+    "description": "Cylinder #14 Detonation"
+  },
+  {
+    "code": "E415",
+    "description": "Cylinder #15 Detonation"
+  },
+  {
+    "code": "E416",
+    "description": "Cylinder #16 Detonation"
+  },
+  {
+    "code": "E417",
+    "description": "Cylinder #17 Detonation"
+  },
+  {
+    "code": "E418",
+    "description": "Cylinder #18 Detonation"
+  },
+  {
+    "code": "E419",
+    "description": "Cylinder #19 Detonation"
+  },
+  {
+    "code": "E420",
+    "description": "Cylinder #20 Detonation"
+  },
+  {
+    "code": "E421",
+    "description": "Cylinder #1 Detonation Shutdown"
+  },
+  {
+    "code": "E422",
+    "description": "Cylinder #2 Detonation Shutdown"
+  },
+  {
+    "code": "E423",
+    "description": "Cylinder #3 Detonation Shutdown"
+  },
+  {
+    "code": "E424",
+    "description": "Cylinder #4 Detonation Shutdown"
+  },
+  {
+    "code": "E425",
+    "description": "Cylinder #5 Detonation Shutdown"
+  },
+  {
+    "code": "E426",
+    "description": "Cylinder #6 Detonation Shutdown"
+  },
+  {
+    "code": "E427",
+    "description": "Cylinder #7 Detonation Shutdown"
+  },
+  {
+    "code": "E428",
+    "description": "Cylinder #8 Detonation Shutdown"
+  },
+  {
+    "code": "E429",
+    "description": "Cylinder #9 Detonation Shutdown"
+  },
+  {
+    "code": "E430",
+    "description": "Cylinder #10 Detonation Shutdown"
+  },
+  {
+    "code": "E431",
+    "description": "Cylinder #11 Detonation Shutdown"
+  },
+  {
+    "code": "E432",
+    "description": "Cylinder #12 Detonation Shutdown"
+  },
+  {
+    "code": "E433",
+    "description": "Cylinder #13 Detonation Shutdown"
+  },
+  {
+    "code": "E434",
+    "description": "Cylinder #14 Detonation Shutdown"
+  },
+  {
+    "code": "E435",
+    "description": "Cylinder #15 Detonation Shutdown"
+  },
+  {
+    "code": "E436",
+    "description": "Cylinder #16 Detonation Shutdown"
+  },
+  {
+    "code": "E437",
+    "description": "Cylinder #17 Detonation Shutdown"
+  },
+  {
+    "code": "E438",
+    "description": "Cylinder #18 Detonation Shutdown"
+  },
+  {
+    "code": "E439",
+    "description": "Cylinder #19 Detonation Shutdown"
+  },
+  {
+    "code": "E440",
+    "description": "Cylinder #20 Detonation Shutdown"
+  },
+  {
+    "code": "E441",
+    "description": "Idle Elevated to Increase Battery Voltage"
+  },
+  {
+    "code": "E442",
+    "description": "Engine Failed to Stop with No Fuel Command"
+  },
+  {
+    "code": "E443",
+    "description": "High Auxiliary Pressure"
+  },
+  {
+    "code": "E444",
+    "description": "Low Auxiliary Pressure"
+  },
+  {
+    "code": "E445",
+    "description": "High Auxiliary Temperature"
+  },
+  {
+    "code": "E446",
+    "description": "Low Auxiliary Temperature"
+  },
+  {
+    "code": "E447",
+    "description": "Park Brake Not Engaged With No Operator In Seat"
+  },
+  {
+    "code": "E448",
+    "description": "PTO Is Engaged With No Operator In Seat"
+  },
+  {
+    "code": "E449",
+    "description": "Implement Not in Hold State With No Operator In Seat"
+  },
+  {
+    "code": "E450",
+    "description": "PTO Not Engaged Because Hitch Not Centered"
+  },
+  {
+    "code": "E451",
+    "description": "PTO Engage Attempted With Remote Rear PTO Switch While Tractor Not In Park"
+  },
+  {
+    "code": "E452",
+    "description": "Excessive Inching Mode Operation"
+  },
+  {
+    "code": "E453",
+    "description": "Desired Gear Prohibited for Machine Speed"
+  },
+  {
+    "code": "E454",
+    "description": "Hydraulic Case Drain Filter Plugged"
+  },
+  {
+    "code": "E455",
+    "description": "Hydraulic Pilot Supply Filter Plugged"
+  },
+  {
+    "code": "E456",
+    "description": "Maintenance Due Soon"
+  },
+  {
+    "code": "E457",
+    "description": "Maintenance Past Due"
+  },
+  {
+    "code": "E458",
+    "description": "High Right Turbine Speed"
+  },
+  {
+    "code": "E459",
+    "description": "Engine Rated Horsepower Output Changed"
+  },
+  {
+    "code": "E460",
+    "description": "Machine Tip Condition Detected"
+  },
+  {
+    "code": "E461",
+    "description": "Ripper Autostow Timed Out"
+  },
+  {
+    "code": "E462",
+    "description": "Local GPS Receiver Internal Temperature High"
+  },
+  {
+    "code": "E463",
+    "description": "Base (Remote) GPS Receiver Internal Temperature High"
+  },
+  {
+    "code": "E464",
+    "description": "Inertial Measurement Unit Internal Temperature High"
+  },
+  {
+    "code": "E465",
+    "description": "Unexpected Guidance System Deactivation"
+  },
+  {
+    "code": "E466",
+    "description": "Feature Mismatch With ECM Swap"
+  },
+  {
+    "code": "E467",
+    "description": "Blade Lift Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E468",
+    "description": "Blade Tilt Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E469",
+    "description": "Blade Pitch Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E470",
+    "description": "Mode Select Switch Depressed At Inappropriate Time"
+  },
+  {
+    "code": "E471",
+    "description": "Manual Select Switch Depressed At Inappropriate Time"
+  },
+  {
+    "code": "E472",
+    "description": "Ripper In/Out Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E473",
+    "description": "Ripper Lift Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E474",
+    "description": "Ripper Autostow Switch Depressed At Inappropriate Time"
+  },
+  {
+    "code": "E475",
+    "description": "Winch Spool In/Out Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E476",
+    "description": "Winch Drum Release Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E477",
+    "description": "Local GPS Receiver L1 Signal Lost"
+  },
+  {
+    "code": "E478",
+    "description": "Local GPS Receiver L2 Signal Lost"
+  },
+  {
+    "code": "E479",
+    "description": "Base (Remote) GPS Receiver L1 Signal Lost"
+  },
+  {
+    "code": "E480",
+    "description": "Base (Remote) GPS Receiver L2 Signal Lost"
+  },
+  {
+    "code": "E481",
+    "description": "DGPS Correction Signal Lost"
+  },
+  {
+    "code": "E482",
+    "description": "Unexpected Left Track Forward Movement Detected"
+  },
+  {
+    "code": "E483",
+    "description": "Unexpected Right Track Forward Movement Detected"
+  },
+  {
+    "code": "E484",
+    "description": "Unexpected Left Track Reverse Movement Detected"
+  },
+  {
+    "code": "E485",
+    "description": "Unexpected Right Track Reverse Movement Detected"
+  },
+  {
+    "code": "E486",
+    "description": "Multiple Security System Master ECMs Detected"
+  },
+  {
+    "code": "E487",
+    "description": "No Security System Master ECM Detected"
+  },
+  {
+    "code": "E488",
+    "description": "Low Intake Valve Actuation Pressure"
+  },
+  {
+    "code": "E489",
+    "description": "Intake Valve Actuation Pressure System Failure"
+  },
+  {
+    "code": "E490",
+    "description": "Park Brake Applied While Shift Lever Not In Neutral"
+  },
+  {
+    "code": "E491",
+    "description": "Incorrect Number of Valve ECMs Detected"
+  },
+  {
+    "code": "E492",
+    "description": "Low Engine Oil Temperature"
+  },
+  {
+    "code": "E493",
+    "description": "Low Boost Pressure #2"
+  },
+  {
+    "code": "E494",
+    "description": "Speed Inappropriate for Automatic Guidance System Operation"
+  },
+  {
+    "code": "E495",
+    "description": "Unexpected Guidance System Deactivation Due to GPS Hardware"
+  },
+  {
+    "code": "E496",
+    "description": "Unexpected Guidance System Deactivation Due to Inertial Measurement Sensor"
+  },
+  {
+    "code": "E497",
+    "description": "Unexpected Guidance System Deactivation Due to Steering System"
+  },
+  {
+    "code": "E498",
+    "description": "Fuel Pressure Present During Initial Cranking"
+  },
+  {
+    "code": "E499",
+    "description": "Fuel Rail #1 Pressure Leak"
+  },
+  {
+    "code": "E500",
+    "description": "Fuel Rail #2 Pressure Leak"
+  },
+  {
+    "code": "E501",
+    "description": "Cylinder #1 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E502",
+    "description": "Cylinder #2 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E503",
+    "description": "Cylinder #3 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E504",
+    "description": "Cylinder #4 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E505",
+    "description": "Cylinder #5 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E506",
+    "description": "Cylinder #6 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E507",
+    "description": "Cylinder #7 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E508",
+    "description": "Cylinder #8 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E509",
+    "description": "Cylinder #9 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E510",
+    "description": "Cylinder #10 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E511",
+    "description": "Cylinder #11 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E512",
+    "description": "Cylinder #12 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E513",
+    "description": "Cylinder #13 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E514",
+    "description": "Cylinder #14 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E515",
+    "description": "Cylinder #15 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E516",
+    "description": "Cylinder #16 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E517",
+    "description": "Cylinder #17 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E518",
+    "description": "Cylinder #18 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E519",
+    "description": "Cylinder #19 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E520",
+    "description": "Cylinder #20 Spark Plug Maintenance Required"
+  },
+  {
+    "code": "E521",
+    "description": "Autolube Pressure Not Decreasing After Cycle"
+  },
+  {
+    "code": "E522",
+    "description": "Blade Angle Control Not In Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E523",
+    "description": "Unable to Determine Rotation Direction of Left Drive Motor"
+  },
+  {
+    "code": "E524",
+    "description": "Unable to Determine Rotation Direction of Right Drive Motor"
+  },
+  {
+    "code": "E525",
+    "description": "High Brake Pump Pressure"
+  },
+  {
+    "code": "E526",
+    "description": "Brake Pump Pressure Not Responding to Command"
+  },
+  {
+    "code": "E527",
+    "description": "High Brake Pump Command"
+  },
+  {
+    "code": "E528",
+    "description": "Service Brake Accumulator Pressure Not Responding"
+  },
+  {
+    "code": "E529",
+    "description": "Operator High Engine Coolant Temperature"
+  },
+  {
+    "code": "E530",
+    "description": "Engine Oil Evacuation Occurred"
+  },
+  {
+    "code": "E531",
+    "description": "Low Transmission Oil Level"
+  },
+  {
+    "code": "E532",
+    "description": "Service Brake Abuse While Gear Too High"
+  },
+  {
+    "code": "E533",
+    "description": "Service Brake Abuse Due to Torque Converter Pedal Misuse"
+  },
+  {
+    "code": "E534",
+    "description": "Swing Movement Detected With No Command Given"
+  },
+  {
+    "code": "E535",
+    "description": "Boom Movement Detected With No Command Given"
+  },
+  {
+    "code": "E536",
+    "description": "Stick Movement Detected With No Command Given"
+  },
+  {
+    "code": "E537",
+    "description": "Extendable Stick Movement Detected With No Command Given"
+  },
+  {
+    "code": "E538",
+    "description": "Bucket Movement Detected With No Command Given"
+  },
+  {
+    "code": "E539",
+    "description": "High Intake Manifold Air Temperature"
+  },
+  {
+    "code": "E540",
+    "description": "Low Engine Oil Refill Tank Level"
+  },
+  {
+    "code": "E541",
+    "description": "Low Steering Accumulator Pressure"
+  },
+  {
+    "code": "E542",
+    "description": "Low Steering Pump Pressure"
+  },
+  {
+    "code": "E543",
+    "description": "High Steering Pump Pressure"
+  },
+  {
+    "code": "E544",
+    "description": "Blade Left Lift Lever Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E545",
+    "description": "Blade Right Lift Lever Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E546",
+    "description": "Articulation Lever Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E547",
+    "description": "Blade Sideshift Lever Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E548",
+    "description": "Circle Drive Lever Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E549",
+    "description": "Blade Pitch Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E550",
+    "description": "Wheel Lean Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E551",
+    "description": "Circle Sideshift Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E552",
+    "description": "Low Aftercooler Coolant Level"
+  },
+  {
+    "code": "E553",
+    "description": "Low Tractor System Air Pressure"
+  },
+  {
+    "code": "E554",
+    "description": "Low Scraper System Air Pressure"
+  },
+  {
+    "code": "E555",
+    "description": "Low Pilot System Air Pressure"
+  },
+  {
+    "code": "E556",
+    "description": "Low Brake Pump Pressure"
+  },
+  {
+    "code": "E557",
+    "description": "Low Boost Pressure #1"
+  },
+  {
+    "code": "E558",
+    "description": "Snapshot Stored"
+  },
+  {
+    "code": "E559",
+    "description": "Event List Memory Low"
+  },
+  {
+    "code": "E560",
+    "description": "Secondary Steering Pump Pressure Not Responding to Command"
+  },
+  {
+    "code": "E561",
+    "description": "Low Hydraulic Oil Temperature"
+  },
+  {
+    "code": "E562",
+    "description": "Steering Lever Has Not Been Aligned To Wheel Steering Angle"
+  },
+  {
+    "code": "E563",
+    "description": "Low Engine Coolant Flow"
+  },
+  {
+    "code": "E564",
+    "description": "Transmission Slip Detected"
+  },
+  {
+    "code": "E565",
+    "description": "Compression Brake Inhibited Due to Lockup Clutch Disengaged"
+  },
+  {
+    "code": "E566",
+    "description": "Compression Brake Inhibited Due to Impeller Clutch Active"
+  },
+  {
+    "code": "E567",
+    "description": "Impeller Clutch Inhibited Due to Compression Brake Active"
+  },
+  {
+    "code": "E568",
+    "description": "Unexpected Left Motor Forward Speed Detected"
+  },
+  {
+    "code": "E569",
+    "description": "Unexpected Left Motor Reverse Speed Detected"
+  },
+  {
+    "code": "E570",
+    "description": "Unexpected Right Motor Forward Speed Detected"
+  },
+  {
+    "code": "E571",
+    "description": "Unexpected Right Motor Reverse Speed Detected"
+  },
+  {
+    "code": "E572",
+    "description": "Brake Engaged Due to Cold Transmission Oil"
+  },
+  {
+    "code": "E573",
+    "description": "High Output Transfer Gear (OTG) Oil Temperature"
+  },
+  {
+    "code": "E574",
+    "description": "Parking Brake Dragging"
+  },
+  {
+    "code": "E575",
+    "description": "Unexpected Drive Motor Forward Speed Detected"
+  },
+  {
+    "code": "E576",
+    "description": "Unexpected Drive Motor Rearward Speed Detected"
+  },
+  {
+    "code": "E577",
+    "description": "Engine Ramp Rate Limited Due to Cold Hydraulic Oil"
+  },
+  {
+    "code": "E578",
+    "description": "Auxiliary System Requested Shutdown"
+  },
+  {
+    "code": "E579",
+    "description": "5th Function Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E580",
+    "description": "6th Function Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E581",
+    "description": "Excessive Park Brake Wear"
+  },
+  {
+    "code": "E582",
+    "description": "Low Differential (Axle) Lube Pressure"
+  },
+  {
+    "code": "E583",
+    "description": "High Air Inlet #1 Differential Pressure"
+  },
+  {
+    "code": "E584",
+    "description": "High Air Inlet #2 Differential Pressure"
+  },
+  {
+    "code": "E585",
+    "description": "High Air Inlet #3 Differential Pressure"
+  },
+  {
+    "code": "E586",
+    "description": "High Air Inlet #4 Differential Pressure"
+  },
+  {
+    "code": "E587",
+    "description": "Low Turbocharger #1 Compressor Inlet Pressure"
+  },
+  {
+    "code": "E588",
+    "description": "Low Turbocharger #2 Compressor Inlet Pressure"
+  },
+  {
+    "code": "E589",
+    "description": "Low Turbocharger #3 Compressor Inlet Pressure"
+  },
+  {
+    "code": "E590",
+    "description": "Low Turbocharger #4 Compressor Inlet Pressure"
+  },
+  {
+    "code": "E591",
+    "description": "Transmission Front Oil Filter Plugged"
+  },
+  {
+    "code": "E592",
+    "description": "Transmission Rear Oil Filter Plugged"
+  },
+  {
+    "code": "E593",
+    "description": "Aftertreatment Insufficient Temperature to Complete Regeneration"
+  },
+  {
+    "code": "E594",
+    "description": "High Transmission Lube Oil Temperature"
+  },
+  {
+    "code": "E595",
+    "description": "Case Drain Hydraulic Oil Filter Plugged"
+  },
+  {
+    "code": "E596",
+    "description": "Return Hydraulic Oil Filter #2 Plugged"
+  },
+  {
+    "code": "E597",
+    "description": "Unexpected Winch Motor Pressure Detected"
+  },
+  {
+    "code": "E598",
+    "description": "Steering Limited Due to Cold Hydraulic Oil"
+  },
+  {
+    "code": "E599",
+    "description": "Gear Too High for Steering with Cold Oil"
+  },
+  {
+    "code": "E600",
+    "description": "High Hydraulic Oil Temperature Warning"
+  },
+  {
+    "code": "E601",
+    "description": "Cylinder #1 Continuous Misfire"
+  },
+  {
+    "code": "E602",
+    "description": "Cylinder #2 Continuous Misfire"
+  },
+  {
+    "code": "E603",
+    "description": "Cylinder #3 Continuous Misfire"
+  },
+  {
+    "code": "E604",
+    "description": "Cylinder #4 Continuous Misfire"
+  },
+  {
+    "code": "E605",
+    "description": "Cylinder #5 Continuous Misfire"
+  },
+  {
+    "code": "E606",
+    "description": "Cylinder #6 Continuous Misfire"
+  },
+  {
+    "code": "E607",
+    "description": "Cylinder #7 Continuous Misfire"
+  },
+  {
+    "code": "E608",
+    "description": "Cylinder #8 Continuous Misfire"
+  },
+  {
+    "code": "E609",
+    "description": "Cylinder #9 Continuous Misfire"
+  },
+  {
+    "code": "E610",
+    "description": "Cylinder #10 Continuous Misfire"
+  },
+  {
+    "code": "E611",
+    "description": "Cylinder #11 Continuous Misfire"
+  },
+  {
+    "code": "E612",
+    "description": "Cylinder #12 Continuous Misfire"
+  },
+  {
+    "code": "E613",
+    "description": "Cylinder #13 Continuous Misfire"
+  },
+  {
+    "code": "E614",
+    "description": "Cylinder #14 Continuous Misfire"
+  },
+  {
+    "code": "E615",
+    "description": "Cylinder #15 Continuous Misfire"
+  },
+  {
+    "code": "E616",
+    "description": "Cylinder #16 Continuous Misfire"
+  },
+  {
+    "code": "E617",
+    "description": "Machine Lockout Active"
+  },
+  {
+    "code": "E618",
+    "description": "Park Brake Lockout Active"
+  },
+  {
+    "code": "E619",
+    "description": "Transmission Lockout Active"
+  },
+  {
+    "code": "E620",
+    "description": "Starter Lockout Active"
+  },
+  {
+    "code": "E621",
+    "description": "Body Up"
+  },
+  {
+    "code": "E622",
+    "description": "Hoist System Not In Float"
+  },
+  {
+    "code": "E623",
+    "description": "Low Left Track Forward Steering Pressure"
+  },
+  {
+    "code": "E624",
+    "description": "Low Left Track Reverse Steering Pressure"
+  },
+  {
+    "code": "E625",
+    "description": "Low Right Track Forward Steering Pressure"
+  },
+  {
+    "code": "E626",
+    "description": "Low Right Track Reverse Steering Pressure"
+  },
+  {
+    "code": "E627",
+    "description": "Parking Brake Applied With Machine In Motion"
+  },
+  {
+    "code": "E628",
+    "description": "Unrecognized User Command"
+  },
+  {
+    "code": "E629",
+    "description": "Harness Disconnect Detected"
+  },
+  {
+    "code": "E630",
+    "description": "Switched Sensor #1 Activated"
+  },
+  {
+    "code": "E631",
+    "description": "Switched Sensor #2 Activated"
+  },
+  {
+    "code": "E632",
+    "description": "Switched Sensor #3 Activated"
+  },
+  {
+    "code": "E633",
+    "description": "Switched Sensor #4 Activated"
+  },
+  {
+    "code": "E636",
+    "description": "Low Aftertreatment Regeneration Device Secondary Air Differential Pressure"
+  },
+  {
+    "code": "E637",
+    "description": "High Aftertreatment Regeneration Device Secondary Air Differential Pressure"
+  },
+  {
+    "code": "E638",
+    "description": "Low Aftertreatment Regeneration Device Secondary Air Gas Mass Flow"
+  },
+  {
+    "code": "E639",
+    "description": "High Aftertreatment Regeneration Device Secondary Air Gas Mass Flow"
+  },
+  {
+    "code": "E640",
+    "description": "Water Spray Activation Time Exceeded"
+  },
+  {
+    "code": "E641",
+    "description": "Vibratory System Manual Mode Time Exceeded While Machine Stationary"
+  },
+  {
+    "code": "E642",
+    "description": "Display Button Pressed Too Long"
+  },
+  {
+    "code": "E643",
+    "description": "Payload Control System Not Zeroed"
+  },
+  {
+    "code": "E644",
+    "description": "Low Transmission Oil Pressure"
+  },
+  {
+    "code": "E645",
+    "description": "Differential (axle) Filter Plugged"
+  },
+  {
+    "code": "E646",
+    "description": "Differential (Final Drive) Filter Plugged"
+  },
+  {
+    "code": "E647",
+    "description": "Right Brake Cooling Oil Filter Plugged"
+  },
+  {
+    "code": "E648",
+    "description": "Left Brake Cooling Oil Filter Plugged"
+  },
+  {
+    "code": "E649",
+    "description": "Engine Cooling Fan Drive Oil Filter Plugged"
+  },
+  {
+    "code": "E650",
+    "description": "High Differential (Axle) Lube Pressure"
+  },
+  {
+    "code": "E651",
+    "description": "Low Differential (Final Drive) Lube Pressure"
+  },
+  {
+    "code": "E652",
+    "description": "Low Service Brake Accumulator Pressure"
+  },
+  {
+    "code": "E653",
+    "description": "Low Secondary Brake Accumulator Pressure"
+  },
+  {
+    "code": "E654",
+    "description": "High Generator Winding Temperature"
+  },
+  {
+    "code": "E655",
+    "description": "High DC Power Bus Voltage #1"
+  },
+  {
+    "code": "E656",
+    "description": "High DC Power Bus Voltage #2"
+  },
+  {
+    "code": "E657",
+    "description": "High Generator Phase A Current"
+  },
+  {
+    "code": "E658",
+    "description": "High Power Inverter #1 Temperature"
+  },
+  {
+    "code": "E659",
+    "description": "High Power Inverter #2 Temperature"
+  },
+  {
+    "code": "E660",
+    "description": "Secondary Brake Accumulator Pressure Not Responding"
+  },
+  {
+    "code": "E661",
+    "description": "High Brake Cooling Pump Speed"
+  },
+  {
+    "code": "E662",
+    "description": "High Engine Cooling Fan Speed"
+  },
+  {
+    "code": "E663",
+    "description": "Body Up While Machine In Motion"
+  },
+  {
+    "code": "E664",
+    "description": "Low Differential (axle) Oil Level"
+  },
+  {
+    "code": "E665",
+    "description": "Hydraulic Hoist Screen Filter Plugged"
+  },
+  {
+    "code": "E666",
+    "description": "Low Oil Filter Differential Pressure"
+  },
+  {
+    "code": "E667",
+    "description": "Machine Overspeed"
+  },
+  {
+    "code": "E668",
+    "description": "High Drive Motor Phase A Current"
+  },
+  {
+    "code": "E669",
+    "description": "High Drive Motor Phase B Current"
+  },
+  {
+    "code": "E670",
+    "description": "High Drive Motor Phase C Current"
+  },
+  {
+    "code": "E671",
+    "description": "High Drive Motor #1 Winding Temperature"
+  },
+  {
+    "code": "E672",
+    "description": "High Drive Motor #2 Winding Temperature"
+  },
+  {
+    "code": "E673",
+    "description": "Low DC Power Bus Voltage #1"
+  },
+  {
+    "code": "E674",
+    "description": "Low DC Power Bus Voltage #2"
+  },
+  {
+    "code": "E675",
+    "description": "High Generator Phase B Current"
+  },
+  {
+    "code": "E676",
+    "description": "High Generator Phase C Current"
+  },
+  {
+    "code": "E677",
+    "description": "High Steering Accumulator Pressure"
+  },
+  {
+    "code": "E678",
+    "description": "Ground Level Shutdown"
+  },
+  {
+    "code": "E679",
+    "description": "Idle Elevated To Increase Engine Coolant Temperature"
+  },
+  {
+    "code": "E680",
+    "description": "Access Ladder Lowered With Transmission In Gear"
+  },
+  {
+    "code": "E681",
+    "description": "Payload Above Target Weight"
+  },
+  {
+    "code": "E682",
+    "description": "Engine Above Top Engine Speed Limit"
+  },
+  {
+    "code": "E683",
+    "description": "High Engine Oil Pressure"
+  },
+  {
+    "code": "E684",
+    "description": "High Catalyst Temperature"
+  },
+  {
+    "code": "E685",
+    "description": "Laser Receiver Signal Interference"
+  },
+  {
+    "code": "E686",
+    "description": "All Wheel Drive (AWD) Limited Due to Cold Hydraulic Oil"
+  },
+  {
+    "code": "E687",
+    "description": "Fuel Filter #1 Restriction"
+  },
+  {
+    "code": "E688",
+    "description": "Fuel Filter #2 Restriction"
+  },
+  {
+    "code": "E689",
+    "description": "High Front Tire Temperature"
+  },
+  {
+    "code": "E690",
+    "description": "High Rear Tire Temperature"
+  },
+  {
+    "code": "E691",
+    "description": "Speed Limited Due to High Tire Temperature"
+  },
+  {
+    "code": "E692",
+    "description": "High Powertrain Oil Tank Temperature"
+  },
+  {
+    "code": "E693",
+    "description": "High Powertrain Oil Temperature"
+  },
+  {
+    "code": "E694",
+    "description": "Drive Motor Overspeed"
+  },
+  {
+    "code": "E695",
+    "description": "Unexpected Motor Speed Detection Disabled"
+  },
+  {
+    "code": "E696",
+    "description": "Opposite Machine Movement Commands Disabled"
+  },
+  {
+    "code": "E697",
+    "description": "Negative High Peak Frame Bias"
+  },
+  {
+    "code": "E698",
+    "description": "Positive High Peak Frame Rack"
+  },
+  {
+    "code": "E699",
+    "description": "Negative High Peak Frame Rack"
+  },
+  {
+    "code": "E700",
+    "description": "Negative High Peak Frame Pitch"
+  },
+  {
+    "code": "E701",
+    "description": "Invalid Event"
+  },
+  {
+    "code": "E702",
+    "description": "High Left Track Steering Pressure"
+  },
+  {
+    "code": "E703",
+    "description": "High Right Track Steering Pressure"
+  },
+  {
+    "code": "E704",
+    "description": "Automatic Engine Speed Control (AESC) Disabled Due to System Fault"
+  },
+  {
+    "code": "E705",
+    "description": "Power Cable Reel Out of Cable"
+  },
+  {
+    "code": "E706",
+    "description": "Park Brake Disabled Due to System Fault"
+  },
+  {
+    "code": "E707",
+    "description": "Transmission Failed to Engage Desired Gear"
+  },
+  {
+    "code": "E708",
+    "description": "High Air Conditioner Compressor Temperature"
+  },
+  {
+    "code": "E709",
+    "description": "High Air Conditioner Compressor Voltage"
+  },
+  {
+    "code": "E710",
+    "description": "Low Air Conditioner Compressor Voltage"
+  },
+  {
+    "code": "E711",
+    "description": "High Accessory Power Converter Temperature"
+  },
+  {
+    "code": "E712",
+    "description": "High Accessory Power Converter Output Voltage"
+  },
+  {
+    "code": "E713",
+    "description": "Low Accessory Power Converter Output Voltage"
+  },
+  {
+    "code": "E714",
+    "description": "High Battery Charger Current"
+  },
+  {
+    "code": "E715",
+    "description": "Ground Fault"
+  },
+  {
+    "code": "E716",
+    "description": "Conflicting Brake Pressure Information"
+  },
+  {
+    "code": "E717",
+    "description": "Engine Exhaust NOx Level Sensor Operating Temperature Not Reached"
+  },
+  {
+    "code": "E718",
+    "description": "Screed Height Adjustment Switch Not In Hold Position At Inappropriate Time"
+  },
+  {
+    "code": "E719",
+    "description": "High Drive Motor Winding Temperature"
+  },
+  {
+    "code": "E720",
+    "description": "High Drive Motor Bearing #1 Temperature"
+  },
+  {
+    "code": "E721",
+    "description": "Automatic Engine Speed Control (AESC) Speed Change Locked Out"
+  },
+  {
+    "code": "E722",
+    "description": "Low Powertrain Lube Pressure"
+  },
+  {
+    "code": "E723",
+    "description": "Implement System Limited Due to Cold Hydraulic Oil"
+  },
+  {
+    "code": "E724",
+    "description": "High Generator Bearing #1 Temperature"
+  },
+  {
+    "code": "E725",
+    "description": "High Generator Bearing #2 Temperature"
+  },
+  {
+    "code": "E726",
+    "description": "High Drive Motor Bearing #2 Temperature"
+  },
+  {
+    "code": "E727",
+    "description": "Engine Exhaust Emissions Feedback Feature Manually Disabled"
+  },
+  {
+    "code": "E728",
+    "description": "Parking Brake Retract Motor Activated"
+  },
+  {
+    "code": "E729",
+    "description": "Left Final Drive Filter Plugged"
+  },
+  {
+    "code": "E730",
+    "description": "Right Final Drive Filter Plugged"
+  },
+  {
+    "code": "E731",
+    "description": "Low Left Final Drive Lube Pressure"
+  },
+  {
+    "code": "E732",
+    "description": "Low Right Final Drive Lube Pressure"
+  },
+  {
+    "code": "E733",
+    "description": "High Left Final Drive Lube Temperature"
+  },
+  {
+    "code": "E734",
+    "description": "High Right Final Drive Lube Temperature"
+  },
+  {
+    "code": "E735",
+    "description": "Transmission Gear Limited Due To Cold Transmission Oil"
+  },
+  {
+    "code": "E736",
+    "description": "Torque Converter Screen Filter Plugged"
+  },
+  {
+    "code": "E737",
+    "description": "Inching Control Disabled Due to System Fault"
+  },
+  {
+    "code": "E738",
+    "description": "High Generator Winding #1 Temperature"
+  },
+  {
+    "code": "E739",
+    "description": "High Generator Winding #2 Temperature"
+  },
+  {
+    "code": "E740",
+    "description": "Unexpected Machine Movement Detection Disabled"
+  },
+  {
+    "code": "E741",
+    "description": "High Power Inverter Temperature #3"
+  },
+  {
+    "code": "E742",
+    "description": "High Power Inverter Temperature #4"
+  },
+  {
+    "code": "E743",
+    "description": "High Power Inverter Temperature #5"
+  },
+  {
+    "code": "E744",
+    "description": "High Power Inverter Temperature #6"
+  },
+  {
+    "code": "E745",
+    "description": "High Power Inverter Temperature #7"
+  },
+  {
+    "code": "E746",
+    "description": "Low Secondary Steering Oil Flow"
+  },
+  {
+    "code": "E747",
+    "description": "Cylinder #17 Continuous Misfire"
+  },
+  {
+    "code": "E748",
+    "description": "Cylinder #18 Continuous Misfire"
+  },
+  {
+    "code": "E749",
+    "description": "Cylinder #19 Continuous Misfire"
+  },
+  {
+    "code": "E750",
+    "description": "Cylinder #20 Continuous Misfire"
+  },
+  {
+    "code": "E751",
+    "description": "Cylinder #17 Intermittent Misfire"
+  },
+  {
+    "code": "E752",
+    "description": "Cylinder #18 Intermittent Misfire"
+  },
+  {
+    "code": "E753",
+    "description": "Cylinder #19 Intermittent Misfire"
+  },
+  {
+    "code": "E754",
+    "description": "Cylinder #20 Intermittent Misfire"
+  },
+  {
+    "code": "E755",
+    "description": "Low Ride Control Accumulator Pressure"
+  },
+  {
+    "code": "E756",
+    "description": "Low Generator Voltage"
+  },
+  {
+    "code": "E757",
+    "description": "Crowbar Protection Circuit Not Responding to Command"
+  },
+  {
+    "code": "E758",
+    "description": "Unexpected Crowbar Protection Circuit Activation"
+  },
+  {
+    "code": "E759",
+    "description": "High Chopper Module Output Current"
+  },
+  {
+    "code": "E760",
+    "description": "High Retarding Contactor Output Current"
+  },
+  {
+    "code": "E761",
+    "description": "Drive Motor Phase Current Imbalance"
+  },
+  {
+    "code": "E762",
+    "description": "Machine Driven with Cold Transmission"
+  },
+  {
+    "code": "E763",
+    "description": "Trip Data Memory Low"
+  },
+  {
+    "code": "E764",
+    "description": "Trip Data Memory Full"
+  },
+  {
+    "code": "E765",
+    "description": "Transmission Charge Filter Plugged"
+  },
+  {
+    "code": "E766",
+    "description": "Torque Converter Filter Plugged"
+  },
+  {
+    "code": "E767",
+    "description": "Lockup Clutch Filter Plugged"
+  },
+  {
+    "code": "E768",
+    "description": "Engine Shutdown Due to Loss of Machine Lockout"
+  },
+  {
+    "code": "E769",
+    "description": "Low Catalyst Differential Pressure"
+  },
+  {
+    "code": "E770",
+    "description": "High Fuel Rail Temperature"
+  },
+  {
+    "code": "E771",
+    "description": "High Aftercooler Temperature"
+  },
+  {
+    "code": "E772",
+    "description": "Conveyor Material Height Sensor Changed During Operation"
+  },
+  {
+    "code": "E773",
+    "description": "Left Conveyor Material Height Sensor Signal Out of Range"
+  },
+  {
+    "code": "E774",
+    "description": "Right Conveyor Material Height Sensor Signal Out of Range"
+  },
+  {
+    "code": "E775",
+    "description": "High Left Exhaust #2 Temperature"
+  },
+  {
+    "code": "E776",
+    "description": "High Right Exhaust #2 Temperature"
+  },
+  {
+    "code": "E777",
+    "description": "Positive High Peak Frame Bias"
+  },
+  {
+    "code": "E778",
+    "description": "High Peak Frame Rack"
+  },
+  {
+    "code": "E779",
+    "description": "Positive High Peak Frame Pitch"
+  },
+  {
+    "code": "E780",
+    "description": "Conflicting Transmission Selector Position Information"
+  },
+  {
+    "code": "E781",
+    "description": "Low Injector Actuation Pressure"
+  },
+  {
+    "code": "E782",
+    "description": "Lift Pressure Rate of Change Too High to Weigh Payload"
+  },
+  {
+    "code": "E783",
+    "description": "Insufficient Bucket Rack or Excessive Machine Pitch to Weigh Payload"
+  },
+  {
+    "code": "E784",
+    "description": "Payload Weight Too Heavy to Zero"
+  },
+  {
+    "code": "E785",
+    "description": "Access Platform Lowered With Transmission In Gear"
+  },
+  {
+    "code": "E786",
+    "description": "Access Platform Lowered With Park Brake Disengaged"
+  },
+  {
+    "code": "E787",
+    "description": "Transmission Neutralized Due to Access Platform Lowered"
+  },
+  {
+    "code": "E788",
+    "description": "Auxiliary Hydraulics #1 Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E789",
+    "description": "Auxiliary Hydraulics #2 Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E790",
+    "description": "Auxiliary Hydraulics #3 Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E791",
+    "description": "Excessive Air Conditioning Refrigerant Monitoring Circuit Open Time"
+  },
+  {
+    "code": "E792",
+    "description": "High Air Conditioning Clutch Cycle Rate"
+  },
+  {
+    "code": "E793",
+    "description": "Cab Air Heater Engine Coolant Valve Not Responding To Command"
+  },
+  {
+    "code": "E794",
+    "description": "Steering Systems Not Synchronized"
+  },
+  {
+    "code": "E795",
+    "description": "Machine Speed Excessive for Machine Articulation Angle"
+  },
+  {
+    "code": "E796",
+    "description": "Machine Articulation Angle Limited Due to Machine Speed"
+  },
+  {
+    "code": "E797",
+    "description": "Low Brake Boost Pressure"
+  },
+  {
+    "code": "E798",
+    "description": "Low Brake Fluid Level"
+  },
+  {
+    "code": "E799",
+    "description": "Center Implement Pump Oil Supply Shutoff Valve Closed With Pump Running"
+  },
+  {
+    "code": "E800",
+    "description": "Right Implement Pump Oil Supply Shutoff Valve Closed With Pump Running"
+  },
+  {
+    "code": "E801",
+    "description": "Cylinder #1 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E802",
+    "description": "Cylinder #2 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E803",
+    "description": "Cylinder #3 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E804",
+    "description": "Cylinder #4 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E805",
+    "description": "Cylinder #5 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E806",
+    "description": "Cylinder #6 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E807",
+    "description": "Cylinder #7 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E808",
+    "description": "Cylinder #8 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E809",
+    "description": "Cylinder #9 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E810",
+    "description": "Cylinder #10 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E811",
+    "description": "Cylinder #11 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E812",
+    "description": "Cylinder #12 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E813",
+    "description": "Cylinder #13 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E814",
+    "description": "Cylinder #14 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E815",
+    "description": "Cylinder #15 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E816",
+    "description": "Cylinder #16 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E817",
+    "description": "Cylinder #17 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E818",
+    "description": "Cylinder #18 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E819",
+    "description": "Cylinder #19 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E820",
+    "description": "Cylinder #20 High Exhaust Port Temperature"
+  },
+  {
+    "code": "E821",
+    "description": "Cylinder #1 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E822",
+    "description": "Cylinder #2 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E823",
+    "description": "Cylinder #3 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E824",
+    "description": "Cylinder #4 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E825",
+    "description": "Cylinder #5 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E826",
+    "description": "Cylinder #6 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E827",
+    "description": "Cylinder #7 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E828",
+    "description": "Cylinder #8 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E829",
+    "description": "Cylinder #9 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E830",
+    "description": "Cylinder #10 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E831",
+    "description": "Cylinder #11 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E832",
+    "description": "Cylinder #12 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E833",
+    "description": "Cylinder #13 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E834",
+    "description": "Cylinder #14 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E835",
+    "description": "Cylinder #15 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E836",
+    "description": "Cylinder #16 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E837",
+    "description": "Cylinder #17 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E838",
+    "description": "Cylinder #18 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E839",
+    "description": "Cylinder #19 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E840",
+    "description": "Cylinder #20 Exhaust Port Temperature Deviating High"
+  },
+  {
+    "code": "E841",
+    "description": "Cylinder #1 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E842",
+    "description": "Cylinder #2 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E843",
+    "description": "Cylinder #3 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E844",
+    "description": "Cylinder #4 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E845",
+    "description": "Cylinder #5 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E846",
+    "description": "Cylinder #6 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E847",
+    "description": "Cylinder #7 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E848",
+    "description": "Cylinder #8 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E849",
+    "description": "Cylinder #9 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E850",
+    "description": "Cylinder #10 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E851",
+    "description": "Cylinder #11 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E852",
+    "description": "Cylinder #12 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E853",
+    "description": "Cylinder #13 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E854",
+    "description": "Cylinder #14 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E855",
+    "description": "Cylinder #15 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E856",
+    "description": "Cylinder #16 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E857",
+    "description": "Cylinder #17 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E858",
+    "description": "Cylinder #18 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E859",
+    "description": "Cylinder #19 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E860",
+    "description": "Cylinder #20 Exhaust Port Temperature Deviating Low"
+  },
+  {
+    "code": "E861",
+    "description": "Clock Manual Alignment Required"
+  },
+  {
+    "code": "E862",
+    "description": "Attachment Hydraulic Oil Filter Plugged"
+  },
+  {
+    "code": "E863",
+    "description": "Abnormal Machine Auto Lube System Operation"
+  },
+  {
+    "code": "E864",
+    "description": "Low Gas Fuel Differential Pressure"
+  },
+  {
+    "code": "E865",
+    "description": "High Gas Fuel Differential Pressure"
+  },
+  {
+    "code": "E866",
+    "description": "Low Gas Fuel Flow Rate"
+  },
+  {
+    "code": "E867",
+    "description": "Improper Gas Flow Control Valve Response"
+  },
+  {
+    "code": "E868",
+    "description": "Gas Flow Control Valve Malfunction"
+  },
+  {
+    "code": "E869",
+    "description": "Unstable Gas Fuel Pressure"
+  },
+  {
+    "code": "E870",
+    "description": "High Turbo Turbine Inlet Air Temperature"
+  },
+  {
+    "code": "E871",
+    "description": "Geographical Exclusive Zone #1 Boundary Violation"
+  },
+  {
+    "code": "E872",
+    "description": "Geographical Exclusive Zone #2 Boundary Violation"
+  },
+  {
+    "code": "E873",
+    "description": "Geographical Exclusive Zone #3 Boundary Violation"
+  },
+  {
+    "code": "E874",
+    "description": "Geographical Exclusive Zone #4 Boundary Violation"
+  },
+  {
+    "code": "E875",
+    "description": "Low System Voltage"
+  },
+  {
+    "code": "E876",
+    "description": "High System Voltage"
+  },
+  {
+    "code": "E877",
+    "description": "High Transmission Oil Temperature"
+  },
+  {
+    "code": "E878",
+    "description": "High Hydraulic Oil Temperature"
+  },
+  {
+    "code": "E879",
+    "description": "Hydraulic Tank Oil Filter Plugged"
+  },
+  {
+    "code": "E880",
+    "description": "E/H (Implement Pilot Supply) Filter Plugged"
+  },
+  {
+    "code": "E881",
+    "description": "Multiple Stations on Master Control Data Link"
+  },
+  {
+    "code": "E882",
+    "description": "Low Brake Oil Cooler Pressure"
+  },
+  {
+    "code": "E883",
+    "description": "Engine Failed To Stop When Fuel Solenoid Disengaged"
+  },
+  {
+    "code": "E884",
+    "description": "Fuel Correction Factor Upper Limit Reached"
+  },
+  {
+    "code": "E885",
+    "description": "Fuel Correction Factor Lower Limit Reached"
+  },
+  {
+    "code": "E886",
+    "description": "Compression Brake System Failure"
+  },
+  {
+    "code": "E887",
+    "description": "Blade Function Disabled Due to System Fault"
+  },
+  {
+    "code": "E888",
+    "description": "Ripper Function Disabled Due to System Fault"
+  },
+  {
+    "code": "E889",
+    "description": "Winch Function Disabled Due to System Fault"
+  },
+  {
+    "code": "E890",
+    "description": "Auto Lube System Cannot Operate"
+  },
+  {
+    "code": "E891",
+    "description": "Geographical Exclusive Zone #5 Boundary Violation"
+  },
+  {
+    "code": "E892",
+    "description": "Blade Tilt Limiting Disabled Due to System Fault"
+  },
+  {
+    "code": "E893",
+    "description": "High Engine Oil Level"
+  },
+  {
+    "code": "E894",
+    "description": "Power Inverter Control #1 Signal Enable Mismatch"
+  },
+  {
+    "code": "E895",
+    "description": "Power Inverter Control #2 Signal Enable Mismatch"
+  },
+  {
+    "code": "E896",
+    "description": "Inverter Interface Module Enable Mismatch"
+  },
+  {
+    "code": "E897",
+    "description": "Electric Retarding Grid #2 Contactor Signal Mismatch"
+  },
+  {
+    "code": "E898",
+    "description": "High DC Power Bus Current"
+  },
+  {
+    "code": "E899",
+    "description": "Power Transistor Wiring Incorrect"
+  },
+  {
+    "code": "E900",
+    "description": "Drive Motor Phase A Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E901",
+    "description": "Drive Motor Phase A Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E902",
+    "description": "Drive Motor Phase B Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E903",
+    "description": "Drive Motor Phase B Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E904",
+    "description": "Drive Motor Phase C Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E905",
+    "description": "Drive Motor Phase C Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E906",
+    "description": "Drive Motor Speed Signal Mismatch"
+  },
+  {
+    "code": "E907",
+    "description": "Low Electric Retarding Grid #1 Current"
+  },
+  {
+    "code": "E908",
+    "description": "Low Electric Retarding Grid #2 Current"
+  },
+  {
+    "code": "E909",
+    "description": "Low DC Power Bus #1 Current"
+  },
+  {
+    "code": "E910",
+    "description": "Low DC Power Bus #2 Current"
+  },
+  {
+    "code": "E911",
+    "description": "Unexpected Chopper Module Output Current Detected"
+  },
+  {
+    "code": "E912",
+    "description": "Unexpected Retarding Grid Contactor Output"
+  },
+  {
+    "code": "E913",
+    "description": "Low Power Inverter Capacitance"
+  },
+  {
+    "code": "E914",
+    "description": "DC Power Bus #1 Voltage Mismatch"
+  },
+  {
+    "code": "E915",
+    "description": "Primary Retarding Capacity Exceeded"
+  },
+  {
+    "code": "E916",
+    "description": "High Power Converter Temperature #1"
+  },
+  {
+    "code": "E917",
+    "description": "High Power Converter Temperature #2"
+  },
+  {
+    "code": "E918",
+    "description": "Electric Retarding Grid #2 Power Transistor Signal Mismatch"
+  },
+  {
+    "code": "E919",
+    "description": "Quick Coupler Desired State Unknown"
+  },
+  {
+    "code": "E920",
+    "description": "High Steering Control Force Feedback Motor Temperature"
+  },
+  {
+    "code": "E921",
+    "description": "Aftertreatment Diesel Particulate Filter System Mismatch"
+  },
+  {
+    "code": "E922",
+    "description": "Low Generator Phase A-B Voltage"
+  },
+  {
+    "code": "E923",
+    "description": "Generator Phase A Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E924",
+    "description": "Generator Phase A Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E925",
+    "description": "Generator Phase B Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E926",
+    "description": "Generator Phase B Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E927",
+    "description": "Generator Phase C Power Transistor #1 Signal Mismatch"
+  },
+  {
+    "code": "E928",
+    "description": "Generator Phase C Power Transistor #2 Signal Mismatch"
+  },
+  {
+    "code": "E929",
+    "description": "Battery Charging System Not Charging"
+  },
+  {
+    "code": "E930",
+    "description": "High Aftertreatment #1 SCR Dosing Reagent Pressure"
+  },
+  {
+    "code": "E931",
+    "description": "Low Aftertreatment #1 SCR Dosing Reagent Pressure"
+  },
+  {
+    "code": "E932",
+    "description": "High Aftertreatment #2 SCR Dosing Reagent Pressure"
+  },
+  {
+    "code": "E933",
+    "description": "Low Aftertreatment #2 SCR Dosing Reagent Pressure"
+  },
+  {
+    "code": "E934",
+    "description": "High Aftertreatment #1 SCR Dosing Reagent Temperature #1"
+  },
+  {
+    "code": "E935",
+    "description": "High Aftertreatment #1 SCR Dosing Reagent Temperature #2"
+  },
+  {
+    "code": "E936",
+    "description": "High Aftertreatment #1 SCR Dosing Reagent Temperature #1"
+  },
+  {
+    "code": "E937",
+    "description": "High Aftertreatment #1SCR Dosing Reagent Temperature #2"
+  },
+  {
+    "code": "E938",
+    "description": "High Aftertreatment #2 SCR Dosing Reagent Temperature #1"
+  },
+  {
+    "code": "E939",
+    "description": "High Aftertreatment #2 SCR Dosing Reagent Temperature #2"
+  },
+  {
+    "code": "E940",
+    "description": "High Aftertreatment #2 SCR Dosing Reagent Temperature #1"
+  },
+  {
+    "code": "E941",
+    "description": "High Aftertreatment #2 SCR Dosing Reagent Temperature #2"
+  },
+  {
+    "code": "E942",
+    "description": "High Aftertreatment #1 SCR Catalyst Differential Pressure"
+  },
+  {
+    "code": "E943",
+    "description": "Low Aftertreatment #1 SCR Catalyst Differential Pressure"
+  },
+  {
+    "code": "E944",
+    "description": "High Aftertreatment #2 SCR Catalyst Differential Pressure"
+  },
+  {
+    "code": "E945",
+    "description": "Low Aftertreatment #2 SCR Catalyst Differential Pressure"
+  },
+  {
+    "code": "E946",
+    "description": "High Aftertreatment #1 SCR Catalyst Intake Gas Temperature"
+  },
+  {
+    "code": "E947",
+    "description": "Low Aftertreatment #1 SCR Catalyst Intake Gas Temperature"
+  },
+  {
+    "code": "E948",
+    "description": "High Aftertreatment #2 SCR Catalyst Intake Gas Temperature"
+  },
+  {
+    "code": "E949",
+    "description": "Low Aftertreatment #2 SCR Catalyst Intake Gas Temperature"
+  },
+  {
+    "code": "E950",
+    "description": "High Aftertreatment #1 SCR Catalyst Oulet Gas Temperature"
+  },
+  {
+    "code": "E951",
+    "description": "Low Aftertreatment #1 SCR Catalyst Oulet Gas Temperature"
+  },
+  {
+    "code": "E952",
+    "description": "High Aftertreatment #2 SCR Catalyst Oulet Gas Temperature"
+  },
+  {
+    "code": "E953",
+    "description": "Low Aftertreatment #2 SCR Catalyst Oulet Gas Temperature"
+  },
+  {
+    "code": "E954",
+    "description": "Low Aftertreatment #1 SCR Catalyst Reagent Tank #1 Level"
+  },
+  {
+    "code": "E955",
+    "description": "Low Aftertreatment #1 SCR Catalyst Reagent Tank #2 Level"
+  },
+  {
+    "code": "E956",
+    "description": "Low Aftertreatment #2 SCR Catalyst Reagent Tank #1 Level"
+  },
+  {
+    "code": "E957",
+    "description": "Low Aftertreatment #2 SCR Catalyst Reagent Tank #2 Level"
+  },
+  {
+    "code": "E958",
+    "description": "Low Clean Gas Induction System #1 Temperature #1"
+  },
+  {
+    "code": "E959",
+    "description": "High Clean Gas Induction System #1 Temperature #1"
+  },
+  {
+    "code": "E960",
+    "description": "High Aftertreatment #1 SCR Catalyst Reagent Tank #1 Temperature"
+  },
+  {
+    "code": "E961",
+    "description": "High Aftertreatment #1 SCR Catalyst Reagent Tank #2 Temperature"
+  },
+  {
+    "code": "E962",
+    "description": "High Aftertreatment #2 SCR Catalyst Reagent Tank #1 Temperature"
+  },
+  {
+    "code": "E963",
+    "description": "High Aftertreatment #2 SCR Catalyst Reagent Tank #2 Temperature"
+  },
+  {
+    "code": "E964",
+    "description": "Low Aftertreatment #1 SCR Dosing Atomization Air Assist Pressure"
+  },
+  {
+    "code": "E965",
+    "description": "Low Aftertreatment #2 SCR Dosing Atomization Air Assist Pressure"
+  },
+  {
+    "code": "E966",
+    "description": "High Aftertreatment #1 Outlet NH3"
+  },
+  {
+    "code": "E967",
+    "description": "High Aftertreatment #2 Outlet NH3"
+  },
+  {
+    "code": "E968",
+    "description": "Low Exhaust Valve Actuation System Oil Pressure"
+  },
+  {
+    "code": "E969",
+    "description": "High Exhaust Valve Actuation System Oil Pressure"
+  },
+  {
+    "code": "E970",
+    "description": "Low Clean Gas Induction System #2 Temperature #1"
+  },
+  {
+    "code": "E971",
+    "description": "High Clean Gas Induction System #2 Temperature #1"
+  },
+  {
+    "code": "E972",
+    "description": "Low Clean Gas Induction System #1 Mass Flow"
+  },
+  {
+    "code": "E973",
+    "description": "High Clean Gas Induction System #1 Mass Flow"
+  },
+  {
+    "code": "E974",
+    "description": "Low Clean Gas Induction System #2 Mass Flow"
+  },
+  {
+    "code": "E975",
+    "description": "High Clean Gas Induction System #2 Mass Flow"
+  },
+  {
+    "code": "E976",
+    "description": "Unexpected Drive Pump Signal Pressure Detected"
+  },
+  {
+    "code": "E977",
+    "description": "Unexpected Drive Pump Signal Pressure Detection Disabled"
+  },
+  {
+    "code": "E978",
+    "description": "Generator Phase Imbalance"
+  },
+  {
+    "code": "E979",
+    "description": "Stabilizer Raised While Transmission In Gear"
+  },
+  {
+    "code": "E980",
+    "description": "Turbocharger #1 Overspeed"
+  },
+  {
+    "code": "E981",
+    "description": "Turbocharger #1 Underspeed"
+  },
+  {
+    "code": "E982",
+    "description": "Turbocharger #2 Overspeed"
+  },
+  {
+    "code": "E983",
+    "description": "Turbocharger #2 Underspeed"
+  },
+  {
+    "code": "E984",
+    "description": "Turbocharger Correction Factor Limit Reached"
+  },
+  {
+    "code": "E985",
+    "description": "High Generator Position Sensing Offset"
+  },
+  {
+    "code": "E986",
+    "description": "Transmission Dropbox Oil Filter Plugged"
+  },
+  {
+    "code": "E987",
+    "description": "High Battery Charger Temperature"
+  },
+  {
+    "code": "E988",
+    "description": "DC Ground Fault"
+  },
+  {
+    "code": "E989",
+    "description": "Drive Motor System AC Ground Fault"
+  },
+  {
+    "code": "E990",
+    "description": "High Accessory Bus Current"
+  },
+  {
+    "code": "E991",
+    "description": "DPF Active Regeneration Inhibited Due to Permanent System Lockout"
+  },
+  {
+    "code": "E992",
+    "description": "DPF Active Regeneration Inhibited Due to Temporary System Lockout"
+  },
+  {
+    "code": "E993",
+    "description": "DPF Active Regeneration Inhibited Due to Inhibit Switch"
+  },
+  {
+    "code": "E994",
+    "description": "Low Crankcase Pressure"
+  },
+  {
+    "code": "E995",
+    "description": "High DPF #1 Soot Loading"
+  },
+  {
+    "code": "E996",
+    "description": "High DPF #2 Soot Loading"
+  },
+  {
+    "code": "E997",
+    "description": "High DPF #1 Ash Loading"
+  },
+  {
+    "code": "E998",
+    "description": "High DPF #2 Ash Loading"
+  },
+  {
+    "code": "E999",
+    "description": "Generator System AC Ground Fault"
+  },
+  {
+    "code": "E1000",
+    "description": "High Left Intake Manifold Air Temperature"
+  },
+  {
+    "code": "E1001",
+    "description": "High Right Intake Manifold Air Temperature"
+  },
+  {
+    "code": "E1002",
+    "description": "Low Shift Rail Oil Pressure"
+  },
+  {
+    "code": "E1003",
+    "description": "High Brake Oil Temperature"
+  },
+  {
+    "code": "E1004",
+    "description": "Brake Oil Filter Plugged"
+  },
+  {
+    "code": "E1005",
+    "description": "Main Pump High Pressure Screen Plugged"
+  },
+  {
+    "code": "E1006",
+    "description": "Tilt Pump High Pressure Screen Plugged"
+  },
+  {
+    "code": "E1007",
+    "description": "Fan Pump High Pressure Screen Plugged"
+  },
+  {
+    "code": "E1008",
+    "description": "High DPF #1 Intake Temperature"
+  },
+  {
+    "code": "E1009",
+    "description": "High DPF #1 Intermediate Temperature"
+  },
+  {
+    "code": "E1010",
+    "description": "High DPF #1 Outlet Temperature"
+  },
+  {
+    "code": "E1011",
+    "description": "High DPF #2 Intake Temperature"
+  },
+  {
+    "code": "E1012",
+    "description": "High DPF #2 Intermediate Temperature"
+  },
+  {
+    "code": "E1013",
+    "description": "High DPF #2 Outlet Temperature"
+  },
+  {
+    "code": "E1014",
+    "description": "Low DPF #1 Intake Temperature"
+  },
+  {
+    "code": "E1015",
+    "description": "Low DPF #1 Outlet Temperature"
+  },
+  {
+    "code": "E1016",
+    "description": "Low DPF #2 Intake Temperature"
+  },
+  {
+    "code": "E1017",
+    "description": "Low DPF #2 Outlet Temperature"
+  },
+  {
+    "code": "E1018",
+    "description": "High Particulate Trap #1 Differential Pressure"
+  },
+  {
+    "code": "E1019",
+    "description": "High DPF #2 Differential Pressure"
+  },
+  {
+    "code": "E1020",
+    "description": "Low DPF #1 Differential Pressure"
+  },
+  {
+    "code": "E1021",
+    "description": "Low DPF #2 Differential Pressure"
+  },
+  {
+    "code": "E1022",
+    "description": "Low ARD Fuel Pressure #1"
+  },
+  {
+    "code": "E1023",
+    "description": "Ejector Blade Not Responding To Command"
+  },
+  {
+    "code": "E1024",
+    "description": "Manual Differential Locks Activated Too Long"
+  },
+  {
+    "code": "E1025",
+    "description": "Excessive Aftertreatment Regeneration Device Ignition Failure"
+  },
+  {
+    "code": "E1026",
+    "description": "Excessive Aftertreatment Regeneration Device Loss of Ignition"
+  },
+  {
+    "code": "E1027",
+    "description": "Lift Performed Too Slowly To Weigh Payload"
+  },
+  {
+    "code": "E1028",
+    "description": "Lift Stopped During Weigh"
+  },
+  {
+    "code": "E1029",
+    "description": "High ARD Intake Temperature"
+  },
+  {
+    "code": "E1030",
+    "description": "High ARD Intermediate Temperature"
+  },
+  {
+    "code": "E1031",
+    "description": "High ARD Outlet Temperature"
+  },
+  {
+    "code": "E1032",
+    "description": "Low ARD Intake Temperature"
+  },
+  {
+    "code": "E1033",
+    "description": "Low ARD Intermediate Temperature"
+  },
+  {
+    "code": "E1034",
+    "description": "Low ARD Outlet Temperature"
+  },
+  {
+    "code": "E1035",
+    "description": "Low ARD Purge Air Pressure"
+  },
+  {
+    "code": "E1036",
+    "description": "High Crankcase Pressure"
+  },
+  {
+    "code": "E1037",
+    "description": "Conflicting Seat Position Switch Information"
+  },
+  {
+    "code": "E1038",
+    "description": "Low ARD Supply Air Pressure"
+  },
+  {
+    "code": "E1040",
+    "description": "ARD Manually Disabled"
+  },
+  {
+    "code": "E1041",
+    "description": "ARD Air Pressure Control Actuator Not Responding To Command"
+  },
+  {
+    "code": "E1042",
+    "description": "Average Lift Speed Inconsistent To Weigh Payload"
+  },
+  {
+    "code": "E1043",
+    "description": "Lift Speed Rate of Change Too High To Weigh Payload"
+  },
+  {
+    "code": "E1044",
+    "description": "High Intake Manifold Pressure"
+  },
+  {
+    "code": "E1045",
+    "description": "Low Intake Manifold Pressure"
+  },
+  {
+    "code": "E1046",
+    "description": "High Work Tool Hydraulic Oil Temperature"
+  },
+  {
+    "code": "E1047",
+    "description": "Blade Tilt Limit Reached"
+  },
+  {
+    "code": "E1048",
+    "description": "Blade Tilt Limit Exceeded"
+  },
+  {
+    "code": "E1049",
+    "description": "High DPF Trip Inlet Pressure"
+  },
+  {
+    "code": "E1050",
+    "description": "High Aftertreatment #1 Fuel Pressure #1"
+  },
+  {
+    "code": "E1051",
+    "description": "High Aftertreatment #1 Fuel Pressure #2"
+  },
+  {
+    "code": "E1052",
+    "description": "Low Aftertreatment #1 Fuel Pressure #1"
+  },
+  {
+    "code": "E1053",
+    "description": "Low Aftertreatment #1 Fuel Pressure #2"
+  },
+  {
+    "code": "E1054",
+    "description": "High Aftertreatment #2 Fuel Pressure #1"
+  },
+  {
+    "code": "E1055",
+    "description": "High Aftertreatment #2 Fuel Pressure #2"
+  },
+  {
+    "code": "E1056",
+    "description": "Low Aftertreatment #2 Fuel Pressure #1"
+  },
+  {
+    "code": "E1057",
+    "description": "Low Aftertreatment #2 Fuel Pressure #2"
+  },
+  {
+    "code": "E1058",
+    "description": "Fire Suppression Switch Activated"
+  },
+  {
+    "code": "E1059",
+    "description": "Ground Level Engine Shutdown Switch Activated"
+  },
+  {
+    "code": "E1060",
+    "description": "Cab Engine Shutdown Switch Activated"
+  },
+  {
+    "code": "E1061",
+    "description": "Engine Shutdown Due to Primary Console"
+  },
+  {
+    "code": "E1062",
+    "description": "Engine Shutdown Due to Secondary Console"
+  },
+  {
+    "code": "E1063",
+    "description": "High Water Pump Control Module Temperature"
+  },
+  {
+    "code": "E1064",
+    "description": "Low Water Pump Speed"
+  },
+  {
+    "code": "E1065",
+    "description": "Water Pump Disabled Due to System Fault"
+  },
+  {
+    "code": "E1066",
+    "description": "Water Pump System AC Ground Fault"
+  },
+  {
+    "code": "E1067",
+    "description": "High Drive Motor Winding #1 Temperature"
+  },
+  {
+    "code": "E1068",
+    "description": "High Drive Motor Winding #2 Temperature"
+  },
+  {
+    "code": "E1069",
+    "description": "Fuel Rail #1 Pressure Not Responding"
+  },
+  {
+    "code": "E1070",
+    "description": "Aftertreatment Fuel Injector #1 Not Responding"
+  },
+  {
+    "code": "E1071",
+    "description": "Accessory Power Converter Cannot be Enabled"
+  },
+  {
+    "code": "E1072",
+    "description": "High Air Compressor Temperature"
+  },
+  {
+    "code": "E1073",
+    "description": "Power Generation Assembly #1 Disabled Due To System Fault"
+  },
+  {
+    "code": "E1074",
+    "description": "Power Generation Assembly #2 Disabled Due To System Fault"
+  },
+  {
+    "code": "E1075",
+    "description": "Power Generation Assembly #3 Disabled Due To System Fault"
+  },
+  {
+    "code": "E1076",
+    "description": "Electric Retarding Grid Fan Power Converter Phase Current Imbalance"
+  },
+  {
+    "code": "E1077",
+    "description": "High Electric Retarding Grid Fan Power Converter Current"
+  },
+  {
+    "code": "E1078",
+    "description": "Air Conditioner System AC Ground Fault"
+  },
+  {
+    "code": "E1079",
+    "description": "High Engine Charge Air Cooler #1 Outlet Temperature"
+  },
+  {
+    "code": "E1080",
+    "description": "High Engine Charge Air Cooler #2 Outlet Temperature"
+  },
+  {
+    "code": "E1081",
+    "description": "High Center Brake Oil Temperature"
+  },
+  {
+    "code": "E1082",
+    "description": "High Electric Retarding Grid #1 Accumulated Thermal Energy"
+  },
+  {
+    "code": "E1083",
+    "description": "High Electric Retarding Grid #2 Accumulated Thermal Energy"
+  },
+  {
+    "code": "E1084",
+    "description": "Generator Current Not Responding to Command"
+  },
+  {
+    "code": "E1085",
+    "description": "Generator Overspeed"
+  },
+  {
+    "code": "E1086",
+    "description": "Low Output Transfer Gear (OTG) Oil Level"
+  },
+  {
+    "code": "E1087",
+    "description": "Trend Data Storage Memory Low"
+  },
+  {
+    "code": "E1088",
+    "description": "Trend Data Storage Memory Full"
+  },
+  {
+    "code": "E1089",
+    "description": "Low Engine Exhaust Gas Recirculation Intake Pressure"
+  },
+  {
+    "code": "E1090",
+    "description": "High Engine Exhaust Gas Recirculation Intake Pressure"
+  },
+  {
+    "code": "E1091",
+    "description": "Low Engine Exhaust Gas Recirculation Temperature"
+  },
+  {
+    "code": "E1092",
+    "description": "High Engine Exhaust Gas Recirculation Temperature"
+  },
+  {
+    "code": "E1093",
+    "description": "Low Engine Exhaust Gas Recirculation Differential Pressure"
+  },
+  {
+    "code": "E1094",
+    "description": "High Engine Exhaust Gas Recirculation Differential Pressure"
+  },
+  {
+    "code": "E1095",
+    "description": "Low Engine Exhaust Gas Recirculation Mass Flow Rate"
+  },
+  {
+    "code": "E1096",
+    "description": "High Engine Exhaust Gas Recirculation Mass Flow Rate"
+  },
+  {
+    "code": "E1097",
+    "description": "High Aftertreatment Regeneration Device Supply Air Pressure"
+  },
+  {
+    "code": "E1098",
+    "description": "Low Aftertreatment Regeneration Device Fuel Pressure #2"
+  },
+  {
+    "code": "E1099",
+    "description": "High Crankcase Ventilation Filter Differential Pressure"
+  },
+  {
+    "code": "E1100",
+    "description": "Low Crankcase Ventilation Filter Differential Pressure"
+  },
+  {
+    "code": "E1101",
+    "description": "Intake Valve Actuation System Oil Pressure #1 Not Responding To Command"
+  },
+  {
+    "code": "E1102",
+    "description": "Intake Valve Actuation System Oil Pressure #2 Not Responding To Command"
+  },
+  {
+    "code": "E1103",
+    "description": "Low Intake Valve Actuation System Oil Pressure #1"
+  },
+  {
+    "code": "E1104",
+    "description": "Low Intake Valve Actuation System Oil Pressure #2"
+  },
+  {
+    "code": "E1105",
+    "description": "High Intake Manifold #2 Pressure"
+  },
+  {
+    "code": "E1106",
+    "description": "High Fuel Rail Pump Flow"
+  },
+  {
+    "code": "E1107",
+    "description": "Low Engine Charge Air Cooler #1 Outlet Temperature"
+  },
+  {
+    "code": "E1108",
+    "description": "Low Engine Charge Air Cooler #2 Outlet Temperature"
+  },
+  {
+    "code": "E1109",
+    "description": "Low Engine Charge Air Cooler #3 Outlet Temperature"
+  },
+  {
+    "code": "E1110",
+    "description": "Low Engine Charge Air Cooler #4 Outlet Temperature"
+  },
+  {
+    "code": "E1111",
+    "description": "High Engine Charge Air Cooler #3 Outlet Temperature"
+  },
+  {
+    "code": "E1112",
+    "description": "High Engine Charge Air Cooler #4 Outlet Temperature"
+  },
+  {
+    "code": "E1113",
+    "description": "Low Engine ERG #2 Differential Pressure"
+  },
+  {
+    "code": "E1114",
+    "description": "High Engine ERG #2 Differential Pressure"
+  },
+  {
+    "code": "E1115",
+    "description": "Low Engine ERG #2 Intake Pressure"
+  },
+  {
+    "code": "E1116",
+    "description": "High Engine ERG #2 Intake Pressure"
+  },
+  {
+    "code": "E1117",
+    "description": "Low Engine ERG #2 Temperature"
+  },
+  {
+    "code": "E1118",
+    "description": "High Engine ERG #2 Temperature"
+  },
+  {
+    "code": "E1119",
+    "description": "Low Engine ERG #2 Mass Flow Rate"
+  },
+  {
+    "code": "E1120",
+    "description": "High Engine ERG #2 Mass Flow Rate"
+  },
+  {
+    "code": "E1121",
+    "description": "Engine Exhaust Gas Recirculation Valve Control Not Responding to Command"
+  },
+  {
+    "code": "E1122",
+    "description": "Engine ERG #2 Valve Control Not Responding to Command"
+  },
+  {
+    "code": "E1123",
+    "description": "Engine Exhaust Manifold Bank #1 Flow Balance Valve Actuator Not Responding to Command"
+  },
+  {
+    "code": "E1124",
+    "description": "Engine Exhaust Manifold Bank #2 Flow Balance Valve Actuator Not Responding to Command"
+  },
+  {
+    "code": "E1125",
+    "description": "ARD Fuel Flow Diverter Actuator Not Responding to Command"
+  },
+  {
+    "code": "E1126",
+    "description": "DC Power Bus Voltage Mismatch"
+  },
+  {
+    "code": "E1127",
+    "description": "Low Fuel Filter (Suction Side) Intake Pressure"
+  },
+  {
+    "code": "E1128",
+    "description": "High Fuel Filter (Suction Side) Intake Pressure"
+  },
+  {
+    "code": "E1129",
+    "description": "Fuel Filter (Suction Side) Restriction"
+  },
+  {
+    "code": "E1130",
+    "description": "High Intake Manifold #2 Air Temperature"
+  },
+  {
+    "code": "E1131",
+    "description": "Low Intake Manifold #2 Pressure"
+  },
+  {
+    "code": "E1132",
+    "description": "Inconsistent Configuration Detected"
+  },
+  {
+    "code": "E1133",
+    "description": "Fuel Pump Not Responding to Command"
+  },
+  {
+    "code": "E1134",
+    "description": "Aftertreatment Fuel Pump Not Responding to Command"
+  },
+  {
+    "code": "E1135",
+    "description": "Generator Voltage Out of Range"
+  },
+  {
+    "code": "E1136",
+    "description": "Accessory Power Converter Ground Fault Detection Disabled"
+  },
+  {
+    "code": "E1137",
+    "description": "Remote Control System Shutdown Due to Signal Interference"
+  },
+  {
+    "code": "E1138",
+    "description": "Remote Control System Shutdown Due to Low Signal Strength"
+  },
+  {
+    "code": "E1139",
+    "description": "Short Range Object Detection Sensor #1 Blockage Detected"
+  },
+  {
+    "code": "E1140",
+    "description": "Short Range Object Detection Sensor #2 Blockage Detected"
+  },
+  {
+    "code": "E1141",
+    "description": "Short Range Object Detection Sensor #3 Blockage Detected"
+  },
+  {
+    "code": "E1142",
+    "description": "Short Range Object Detection Sensor #4 Blockage Detected"
+  },
+  {
+    "code": "E1143",
+    "description": "Medium Range Object Detection Sensor #1 Blockage Detected"
+  },
+  {
+    "code": "E1144",
+    "description": "Medium Range Object Detection Sensor #2 Blockage Detected"
+  },
+  {
+    "code": "E1145",
+    "description": "Medium Range Object Detection Sensor #3 Blockage Detected"
+  },
+  {
+    "code": "E1146",
+    "description": "Medium Range Object Detection Sensor #4 Blockage Detected"
+  },
+  {
+    "code": "E1147",
+    "description": "Medium Range Object Detection Sensor #5 Blockage Detected"
+  },
+  {
+    "code": "E1148",
+    "description": "Medium Range Object Detection Sensor #6 Blockage Detected"
+  },
+  {
+    "code": "E1149",
+    "description": "Medium Range Object Detection Sensor #7 Blockage Detected"
+  },
+  {
+    "code": "E1150",
+    "description": "Medium Range Object Detection Sensor #8 Blockage Detected"
+  },
+  {
+    "code": "E1151",
+    "description": "Generator Phase Current Imbalance"
+  },
+  {
+    "code": "E1152",
+    "description": "Armrest Raised while Machine in Motion"
+  },
+  {
+    "code": "E1153",
+    "description": "Autonomous Steering Enable Valve Not Responding to Commands"
+  },
+  {
+    "code": "E1154",
+    "description": "Low DPF #1 Intake Pressure"
+  },
+  {
+    "code": "E1155",
+    "description": "Low DPF #2 Intake Pressure"
+  },
+  {
+    "code": "E1156",
+    "description": "High DPF #1 Intake Pressure"
+  },
+  {
+    "code": "E1157",
+    "description": "High DPF #2 Intake Pressure"
+  },
+  {
+    "code": "E1158",
+    "description": "Low Secondary Steering Pressure"
+  },
+  {
+    "code": "E1159",
+    "description": "Low Brake Cooling Oil Level"
+  },
+  {
+    "code": "E1160",
+    "description": "Secondary Brake Pressure Not Responding to Commands"
+  },
+  {
+    "code": "E1161",
+    "description": "Front Service Brake Pressure Not Responding to Commands"
+  },
+  {
+    "code": "E1162",
+    "description": "Rear Service Brake Pressure Not Responding to Commands"
+  },
+  {
+    "code": "E1163",
+    "description": "High Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1164",
+    "description": "High Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1165",
+    "description": "High Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1166",
+    "description": "Low Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1167",
+    "description": "Low Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1168",
+    "description": "Low Aftertreatment #1 Exhaust Gas Temperature #1"
+  },
+  {
+    "code": "E1169",
+    "description": "High Aftertreatment #1 Secondary Air Pressure"
+  },
+  {
+    "code": "E1170",
+    "description": "Low Aftertreatment #1 Secondary Air Pressure"
+  },
+  {
+    "code": "E1171",
+    "description": "Engine Idle Shutdown Occurred"
+  },
+  {
+    "code": "E1172",
+    "description": "Engine Idle Shutdown Pending"
+  },
+  {
+    "code": "E1173",
+    "description": "High Engine Injector Metering Rail #1 Pressure"
+  },
+  {
+    "code": "E1174",
+    "description": "Low Engine Injector Metering Rail #1 Pressure"
+  },
+  {
+    "code": "E1175",
+    "description": "High Engine Injector Metering Rail #2 Pressure"
+  },
+  {
+    "code": "E1176",
+    "description": "Low Engine Injector Metering Rail #2 Pressure"
+  },
+  {
+    "code": "E1177",
+    "description": "Elevator Charge Pump Filter Plugged"
+  },
+  {
+    "code": "E1178",
+    "description": "Elevator Motor Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1179",
+    "description": "Elevator Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1180",
+    "description": "Engine #2 Failure to Start"
+  },
+  {
+    "code": "E1181",
+    "description": "Engine #3 Failure to Start"
+  },
+  {
+    "code": "E1182",
+    "description": "Drive Motor #1 Manually Disabled"
+  },
+  {
+    "code": "E1183",
+    "description": "Drive Motor #2 Manually Disabled"
+  },
+  {
+    "code": "E1184",
+    "description": "AC Ground Fault"
+  },
+  {
+    "code": "E1185",
+    "description": "Fan Pump/Motor Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1186",
+    "description": "Implement Pilot Oil Filter Plugged"
+  },
+  {
+    "code": "E1187",
+    "description": "Engine Exhaust Manifold Bank #1 Flow Balance Valve Stuck Closed"
+  },
+  {
+    "code": "E1188",
+    "description": "Engine Exhaust Manifold Bank #1 Flow Balance Valve Stuck Open"
+  },
+  {
+    "code": "E1189",
+    "description": "File System Memory Low"
+  },
+  {
+    "code": "E1190",
+    "description": "Low Aftertreatment Cooling Fan Speed"
+  },
+  {
+    "code": "E1191",
+    "description": "High Traction Alternator #1 Rectifier Temperature"
+  },
+  {
+    "code": "E1192",
+    "description": "High Traction Alternator #2 Rectifier Temperature"
+  },
+  {
+    "code": "E1193",
+    "description": "High Traction Alternator #3 Rectifier Temperature"
+  },
+  {
+    "code": "E1194",
+    "description": "High Companion Alternator #1 Rectifier Temperature"
+  },
+  {
+    "code": "E1195",
+    "description": "High Companion Alternator #2 Rectifier Temperature"
+  },
+  {
+    "code": "E1196",
+    "description": "High Companion Alternator #3 Rectifier Temperature"
+  },
+  {
+    "code": "E1197",
+    "description": "Test Flash File Installed"
+  },
+  {
+    "code": "E1198",
+    "description": "Steering/Brake Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1199",
+    "description": "High Companion Alternator #1 Winding Temperature"
+  },
+  {
+    "code": "E1200",
+    "description": "High Companion Alternator #2 Winding Temperature"
+  },
+  {
+    "code": "E1201",
+    "description": "High Companion Alternator #3 Winding Temperature"
+  },
+  {
+    "code": "E1202",
+    "description": "High Traction Alternator #1 Winding Temperature"
+  },
+  {
+    "code": "E1203",
+    "description": "High Traction Alternator #2 Winding Temperature"
+  },
+  {
+    "code": "E1204",
+    "description": "High Traction Alternator #3 Winding Temperature"
+  },
+  {
+    "code": "E1205",
+    "description": "Low Left Front Tire Pressure"
+  },
+  {
+    "code": "E1206",
+    "description": "Low Right Front Tire Pressure"
+  },
+  {
+    "code": "E1207",
+    "description": "Low Left Rear Inner Tire Pressure"
+  },
+  {
+    "code": "E1208",
+    "description": "Low Left Rear Outer Tire Pressure"
+  },
+  {
+    "code": "E1209",
+    "description": "Low Right Rear Inner Tire Pressure"
+  },
+  {
+    "code": "E1210",
+    "description": "Low Right Rear Outer Tire Pressure"
+  },
+  {
+    "code": "E1211",
+    "description": "High Left Front Tire Pressure"
+  },
+  {
+    "code": "E1212",
+    "description": "High Right Front Tire Pressure"
+  },
+  {
+    "code": "E1213",
+    "description": "High Left Rear Inner Tire Pressure"
+  },
+  {
+    "code": "E1214",
+    "description": "High Left Rear Outer Tire Pressure"
+  },
+  {
+    "code": "E1215",
+    "description": "High Right Rear Inner Tire Pressure"
+  },
+  {
+    "code": "E1216",
+    "description": "High Right Rear Outer Tire Pressure"
+  },
+  {
+    "code": "E1217",
+    "description": "Delayed Engine Shutdown Override"
+  },
+  {
+    "code": "E1218",
+    "description": "High Unfiltered Fuel Pressure"
+  },
+  {
+    "code": "E1219",
+    "description": "Low Unfiltered Fuel Pressure"
+  },
+  {
+    "code": "E1220",
+    "description": "Low Cranking Fuel Rail Pressure"
+  },
+  {
+    "code": "E1221",
+    "description": "Low Cranking Fuel Rail #2 Pressure"
+  },
+  {
+    "code": "E1222",
+    "description": "Low Cranking Engine Injector Metering Rail #1 Pressure"
+  },
+  {
+    "code": "E1223",
+    "description": "Front Brake Cooling Filter Plugged"
+  },
+  {
+    "code": "E1224",
+    "description": "Rear Brake Cooling Filter Plugged"
+  },
+  {
+    "code": "E1225",
+    "description": "Brake Charge Pump Filter Plugged"
+  },
+  {
+    "code": "E1226",
+    "description": "Low Cranking Engine Injector Metering Rail #2 Pressure"
+  },
+  {
+    "code": "E1227",
+    "description": "Generator Speed Not Responding to Commands"
+  },
+  {
+    "code": "E1228",
+    "description": "High Intake Manifold Air Differential Temperature"
+  },
+  {
+    "code": "E1229",
+    "description": "Unable to Load in Traction"
+  },
+  {
+    "code": "E1230",
+    "description": "Unable to Load Electric Retarding Grid"
+  },
+  {
+    "code": "E1231",
+    "description": "Long Range Object Detection Sensor #1 Blockage Detected"
+  },
+  {
+    "code": "E1232",
+    "description": "Long Range Object Detection Sensor #2 Blockage Detected"
+  },
+  {
+    "code": "E1233",
+    "description": "Long Range Object Detection Sensor #3 Blockage Detected"
+  },
+  {
+    "code": "E1234",
+    "description": "Long Range Object Detection Sensor #4 Blockage Detected"
+  },
+  {
+    "code": "E1235",
+    "description": "Long Range Object Detection Sensor #5 Blockage Detected"
+  },
+  {
+    "code": "E1236",
+    "description": "Long Range Object Detection Sensor #6 Blockage Detected"
+  },
+  {
+    "code": "E1237",
+    "description": "Long Range Object Detection Sensor #7 Blockage Detected"
+  },
+  {
+    "code": "E1238",
+    "description": "Long Range Object Detection Sensor #8 Blockage Detected"
+  },
+  {
+    "code": "E1239",
+    "description": "DPF #1 Conditions Not Met for Active Regeneration"
+  },
+  {
+    "code": "E1240",
+    "description": "Machine Operation With Rear Engine Stopped"
+  },
+  {
+    "code": "E1241",
+    "description": "Long Range Object Detection Sensor #1 Rotational Speed Not Responding to Command"
+  },
+  {
+    "code": "E1242",
+    "description": "High Interaxle Lock Accumulator Pressure"
+  },
+  {
+    "code": "E1243",
+    "description": "Center Implement Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1244",
+    "description": "Left Front Implement Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1245",
+    "description": "Left Rear Implement Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1246",
+    "description": "Right Implement Pump Case Drain Filter Plugged"
+  },
+  {
+    "code": "E1247",
+    "description": "Predictive Analysis Data Stored"
+  },
+  {
+    "code": "E1248",
+    "description": "Front Cross Axle Lock Speed Mismatch"
+  },
+  {
+    "code": "E1249",
+    "description": "Center Cross Axle Lock Speed Mismatch"
+  },
+  {
+    "code": "E1250",
+    "description": "Rear Cross Axle Lock Speed Mismatch"
+  },
+  {
+    "code": "E1251",
+    "description": "Interaxle Lock Speed Mismatch"
+  },
+  {
+    "code": "E1252",
+    "description": "Low Machine Position Accuracy"
+  },
+  {
+    "code": "E1253",
+    "description": "High Gear Box #1 Oil Temperature"
+  },
+  {
+    "code": "E1254",
+    "description": "High Gear Box #2 Oil Temperature"
+  },
+  {
+    "code": "E1255",
+    "description": "High Gear Box #3 Oil Temperature"
+  },
+  {
+    "code": "E1256",
+    "description": "Key Input Off While Machine in Operation"
+  },
+  {
+    "code": "E1257",
+    "description": "Winch Filter Plugged"
+  },
+  {
+    "code": "E1258",
+    "description": "Low Interaxle Lock Accumulator Pressure"
+  },
+  {
+    "code": "E1259",
+    "description": "Low Main Air Reservoir #1 Pressure"
+  },
+  {
+    "code": "E1260",
+    "description": "Low Main Air Reservoir #2 Pressure"
+  },
+  {
+    "code": "E1261",
+    "description": "Cushion Hitch and Implement Pilot Supply Filter Plugged"
+  },
+  {
+    "code": "E1262",
+    "description": "Engine Throttle Actuator Not Responding to Commands"
+  },
+  {
+    "code": "E1263",
+    "description": "Engine Exhaust Back Pressure Regulator Not Responding to Command"
+  },
+  {
+    "code": "E1264",
+    "description": "High Pressure Common Rail Fuel Pressure Relief Valve Active"
+  },
+  {
+    "code": "E1265",
+    "description": "DPF Active Regeneration Inhibited Due to Low Exhaust Gas Pressure"
+  },
+  {
+    "code": "E1266",
+    "description": "DPF Active Regeneration Usage High"
+  },
+  {
+    "code": "E1267",
+    "description": "Hydraulic Oil Filter Plugged"
+  },
+  {
+    "code": "E1268",
+    "description": "High Left Front Tire Temperature"
+  },
+  {
+    "code": "E1269",
+    "description": "High Right Front Tire Temperature"
+  },
+  {
+    "code": "E1270",
+    "description": "High Left Rear Inner Tire Temperature"
+  },
+  {
+    "code": "E1271",
+    "description": "High Left Rear Outer Tire Temperature"
+  },
+  {
+    "code": "E1272",
+    "description": "High Right Rear Inner Tire Temperature"
+  },
+  {
+    "code": "E1273",
+    "description": "High Right Rear Outer Tire Temperature"
+  },
+  {
+    "code": "E1274",
+    "description": "High DC Power Bus Voltage"
+  },
+  {
+    "code": "E1275",
+    "description": "Low DC Power Bus Voltage"
+  },
+  {
+    "code": "E1276",
+    "description": "High Phase Module A Temperature"
+  },
+  {
+    "code": "E1277",
+    "description": "High Phase Module B Temperature"
+  },
+  {
+    "code": "E1278",
+    "description": "High Phase Module C Temperature"
+  },
+  {
+    "code": "E1279",
+    "description": "Phase Module A Positive Signal Mismatch"
+  },
+  {
+    "code": "E1280",
+    "description": "Phase Module B Negative Signal Mismatch"
+  },
+  {
+    "code": "E1281",
+    "description": "Phase Module C Positive Signal Mismatch"
+  },
+  {
+    "code": "E1282",
+    "description": "Phase Module A Negative Signal Mismatch"
+  },
+  {
+    "code": "E1283",
+    "description": "Phase Module B Positive Signal Mismatch"
+  },
+  {
+    "code": "E1284",
+    "description": "Phase Module C Negative Signal Mismatch"
+  },
+  {
+    "code": "E1285",
+    "description": "Chopper Module Signal Mismatch"
+  },
+  {
+    "code": "E1286",
+    "description": "Fire Suppression System Activated"
+  },
+  {
+    "code": "E1287",
+    "description": "High Transmission Hydrostatic Oil Outlet Temperature"
+  },
+  {
+    "code": "E1288",
+    "description": "High Transmission Charge Oil Pressure"
+  },
+  {
+    "code": "E1289",
+    "description": "Transmission Failed to Engage Synchronizer #1"
+  },
+  {
+    "code": "E1290",
+    "description": "Transmission Failed to Engage Synchronizer #2"
+  },
+  {
+    "code": "E1291",
+    "description": "Transmission Failed to Engage Synchronizer #3"
+  },
+  {
+    "code": "E1292",
+    "description": "Transmission System Failed to Synchronize"
+  },
+  {
+    "code": "E1293",
+    "description": "Transmission Internal Component Overspeed"
+  },
+  {
+    "code": "E1294",
+    "description": "Lockup Clutch Failed to Engage"
+  },
+  {
+    "code": "E1295",
+    "description": "Hydraulic Cooling Oil Filter Plugged"
+  },
+  {
+    "code": "E1296",
+    "description": "Steering Cooling Oil Filter Plugged"
+  },
+  {
+    "code": "E1297",
+    "description": "Left Steering Pump Case Drain Oil Filter Plugged"
+  },
+  {
+    "code": "E1298",
+    "description": "Right Steering Pump Case Drain Oil Filter Plugged"
+  },
+  {
+    "code": "E1299",
+    "description": "High Chopper Module Temperature"
+  },
+  {
+    "code": "E1300",
+    "description": "Aftertreatment Regeneration Cannot Start Due to Low Engine Temperature"
+  },
+  {
+    "code": "E1301",
+    "description": "Aftertreatment Regeneration Cannot Start Due to System Fault"
+  },
+  {
+    "code": "E1302",
+    "description": "Aftertreatment Regeneration Cannot Start Due to Conditions Not Met"
+  },
+  {
+    "code": "E1303",
+    "description": "Excessive Machine Speed with Cold Transmission Oil"
+  },
+  {
+    "code": "E1304",
+    "description": "Secondary Steering Pump Automatic Test Bypassed"
+  },
+  {
+    "code": "E1305",
+    "description": "Initial Assembly Aftertreatment #1 Regeneration Required"
+  },
+  {
+    "code": "E1306",
+    "description": "Initial Assembly Aftertreatment #2 Regeneration Required"
+  },
+  {
+    "code": "E1307",
+    "description": "High Aftertreatment #1 SCR Dosing Atomization Air Assist Pressure"
+  },
+  {
+    "code": "E1308",
+    "description": "High Aftertreatment #2 SCR Dosing Atomization Air Assist Pressure"
+  },
+  {
+    "code": "E1309",
+    "description": "Low Aftertreatment #1 SCR Catalyst Conversion Efficiency"
+  },
+  {
+    "code": "E1310",
+    "description": "Low Aftertreatment #2 SCR Catalyst Conversion Efficiency"
+  },
+  {
+    "code": "E1311",
+    "description": "Low DC Power Bus Voltage Detected During Drivetrain System Test"
+  },
+  {
+    "code": "E1312",
+    "description": "High Generator Phase Current Detected During Drivetrain System Test"
+  },
+  {
+    "code": "E1313",
+    "description": "High DC Power Bus Current Detected During Drivetrain System Test"
+  },
+  {
+    "code": "E1314",
+    "description": "High Auxiliary Temperature #2"
+  },
+  {
+    "code": "E1315",
+    "description": "Low Auxiliary Temperature #2"
+  },
+  {
+    "code": "E1316",
+    "description": "Linkage Elevation Boundary Violation"
+  },
+  {
+    "code": "E1317",
+    "description": "Avoidance System Override Activated"
+  },
+  {
+    "code": "E1318",
+    "description": "Drive Motor Thermal Capacity Exceeded"
+  },
+  {
+    "code": "E1319",
+    "description": "EGR Mass Flow Rate Not Responding"
+  },
+  {
+    "code": "E1320",
+    "description": "Real Time Clock Incorrect"
+  },
+  {
+    "code": "E1325",
+    "description": "Incident Recorder Activated"
+  },
+  {
+    "code": "E1326",
+    "description": "Incorrect Engine Rotation Detected"
+  },
+  {
+    "code": "E1327",
+    "description": "High Engine Speed Shift"
+  },
+  {
+    "code": "E1328",
+    "description": "Transmission Neutral Coast Active"
+  },
+  {
+    "code": "E1329",
+    "description": "High Axle Lock Clutch Accumulated Thermal Energy"
+  },
+  {
+    "code": "E1330",
+    "description": "High Autonomous Cabinet Temperature"
+  },
+  {
+    "code": "E1331",
+    "description": "Wheel Speed versus Transmission Output Speed Mismatch"
+  },
+  {
+    "code": "E1332",
+    "description": "Hydraulic Case Drain Left Oil Filter Plugged"
+  },
+  {
+    "code": "E1333",
+    "description": "Hydraulic Case Drain Right Oil Filter Plugged"
+  },
+  {
+    "code": "E1334",
+    "description": "Implement Left Oil Filter Plugged"
+  },
+  {
+    "code": "E1335",
+    "description": "Implement Right Oil Filter Plugged"
+  },
+  {
+    "code": "E1336",
+    "description": "Access Ladder Lowered With Park Brake Disengaged"
+  },
+  {
+    "code": "E1337",
+    "description": "Access Ladder Lowered"
+  },
+  {
+    "code": "E1338",
+    "description": "Low Left Rear Tire Pressure"
+  },
+  {
+    "code": "E1339",
+    "description": "Low Right Rear Tire Pressure"
+  },
+  {
+    "code": "E1340",
+    "description": "High Left Rear Tire Pressure"
+  },
+  {
+    "code": "E1341",
+    "description": "High Right Rear Tire Pressure"
+  },
+  {
+    "code": "E1342",
+    "description": "High Left Rear Tire Temperature"
+  },
+  {
+    "code": "E1343",
+    "description": "High Right Rear Tire Temperature"
+  },
+  {
+    "code": "E1344",
+    "description": "Emergency Fuel Limit Override Activated"
+  },
+  {
+    "code": "E1345",
+    "description": "Steering Pump Overspeed"
+  },
+  {
+    "code": "E1346",
+    "description": "Position of Other Equipment Within Proximity Is Undetermined"
+  },
+  {
+    "code": "E1347",
+    "description": "High Separate Circuit Coolant Temperature"
+  },
+  {
+    "code": "E1348",
+    "description": "Machine Performance Monitor Memory Full"
+  },
+  {
+    "code": "E1349",
+    "description": "Machine Performance Monitor Memory Low"
+  },
+  {
+    "code": "E1350",
+    "description": "Low Starting System #1 Cranking Speed"
+  },
+  {
+    "code": "E1351",
+    "description": "Low Starting System #2 Cranking Speed"
+  },
+  {
+    "code": "E1352",
+    "description": "High Aftertreatment Cooling Fan Temperature"
+  },
+  {
+    "code": "E1353",
+    "description": "Drive Motor #1 Overspeed"
+  },
+  {
+    "code": "E1354",
+    "description": "Drive Motor #2 Overspeed"
+  },
+  {
+    "code": "E1355",
+    "description": "Low Drive Circuit Pressure"
+  },
+  {
+    "code": "E1356",
+    "description": "High Drive Circuit Pressure"
+  },
+  {
+    "code": "E1357",
+    "description": "Direction Selector Disabled Due to System Fault"
+  },
+  {
+    "code": "E1358",
+    "description": "Direction Selector #1 Disabled Due to System Fault"
+  },
+  {
+    "code": "E1359",
+    "description": "Direction Selector #2 Disabled Due to System Fault"
+  },
+  {
+    "code": "E1360",
+    "description": "Speed Limited Due to Cold Final Drive Oil"
+  },
+  {
+    "code": "E1361",
+    "description": "Low Drive Circuit Pressure Detected During Service Brake Test"
+  },
+  {
+    "code": "E1362",
+    "description": "Low Drive Circuit Pressure Detected During Park Brake Test"
+  },
+  {
+    "code": "E1363",
+    "description": "Low Engine Cooling Fan Speed"
+  },
+  {
+    "code": "E1364",
+    "description": "Low Aftertreatment #1 SCR Catalyst Tank Reagent Concentration"
+  },
+  {
+    "code": "E1365",
+    "description": "High Aftertreatment #1 SCR Catalyst Tank Reagent Concentration"
+  },
+  {
+    "code": "E1366",
+    "description": "Low Aftertreatment #2 SCR Catalyst Tank Reagent Concentration"
+  },
+  {
+    "code": "E1367",
+    "description": "High Aftertreatment #2 SCR Catalyst Tank Reagent Concentration"
+  },
+  {
+    "code": "E1368",
+    "description": "Incorrect Aftertreatment #1 SCR Catalyst Tank Reagent Fluid"
+  },
+  {
+    "code": "E1369",
+    "description": "Incorrect Aftertreatment #2 SCR Catalyst Tank Reagent Fluid"
+  },
+  {
+    "code": "E1370",
+    "description": "Aftertreatment #1 Diesel Exhaust Fluid Dosing Unit Loss of Prime"
+  },
+  {
+    "code": "E1371",
+    "description": "Aftertreatment #2 Diesel Exhaust Fluid Dosing Unit Loss of Prime"
+  },
+  {
+    "code": "E1372",
+    "description": "Machine Speed Not Responding to Command"
+  },
+  {
+    "code": "E1373",
+    "description": "Transmission Neutral Lock Applied While Shift Lever Not in Neutral"
+  },
+  {
+    "code": "E1374",
+    "description": "Steering Valve Spool Not Responding to Command"
+  },
+  {
+    "code": "E1375",
+    "description": "Unexpected Steering Valve Spool Movement Detected"
+  },
+  {
+    "code": "E1376",
+    "description": "Service Brake Abuse Due to Coasting in Neutral"
+  },
+  {
+    "code": "E1377",
+    "description": "Machine Disable Pending Due to Machine Security"
+  },
+  {
+    "code": "E1378",
+    "description": "High ECM Power Input Voltage"
+  },
+  {
+    "code": "E1379",
+    "description": "Low ECM Power Input Voltage"
+  },
+  {
+    "code": "E1380",
+    "description": "Engine Exhaust NOx Level Sensor #1 Operating Temperature Not Reached"
+  },
+  {
+    "code": "E1381",
+    "description": "Engine Exhaust NOx Level Sensor #2 Operating Temperature Not Reached"
+  },
+  {
+    "code": "E1382",
+    "description": "Parallel Lift Disabled Due to System Fault"
+  },
+  {
+    "code": "E1383",
+    "description": "Parallel Lift Disabled Due to Low Hydraulic Oil Temperature"
+  },
+  {
+    "code": "E1384",
+    "description": "Aftertreatment Cooling Fan Oil Filter Plugged"
+  },
+  {
+    "code": "E1385",
+    "description": "Service Brake Pedal Position Mismatch"
+  },
+  {
+    "code": "E1386",
+    "description": "Park Brake Control Position Mismatch"
+  },
+  {
+    "code": "E1387",
+    "description": "Operator Seat Belt Unfastened While Machine is Idle"
+  },
+  {
+    "code": "E1388",
+    "description": "Operator Seat Belt Unfastened While Machine is Not Idle"
+  },
+  {
+    "code": "E1389",
+    "description": "Aftertreatment #1 SCR Operator Inducement"
+  },
+  {
+    "code": "E1390",
+    "description": "Aftertreatment #1 SCR Monitoring System Malfunction"
+  },
+  {
+    "code": "E1391",
+    "description": "High Generator Excitation Field Current"
+  },
+  {
+    "code": "E1392",
+    "description": "High Winch Oil Temperature"
+  },
+  {
+    "code": "E1393",
+    "description": "Machine Sliding"
+  },
+  {
+    "code": "E1394",
+    "description": "Unacceptable Machine Orientation"
+  },
+  {
+    "code": "E1395",
+    "description": "Lift Linkage Not Responding to Command"
+  },
+  {
+    "code": "E1396",
+    "description": "Tilt Linkage Not Responding to Command"
+  },
+  {
+    "code": "E1397",
+    "description": "Access Ladder Lowered with Blade Raise"
+  },
+  {
+    "code": "E1398",
+    "description": "Low Aftertreatment #1 SCR Catalyst Reagent Tank #1 Temperature"
+  },
+  {
+    "code": "E1399",
+    "description": "Low Aftertreatment #1 SCR Catalyst Reagent Tank #2 Temperature"
+  },
+  {
+    "code": "E1400",
+    "description": "Low Aftertreatment #2 SCR Catalyst Reagent Tank #1 Temperature"
+  },
+  {
+    "code": "E1401",
+    "description": "Low Aftertreatment #2 SCR Catalyst Reagent Tank #2 Temperature"
+  },
+  {
+    "code": "E1402",
+    "description": "Low Hoist Cylinder Rod End Pressure"
+  },
+  {
+    "code": "E1403",
+    "description": "Seat Belt Unfastened with Park Brake Disengaged"
+  },
+  {
+    "code": "E1404",
+    "description": "Powertrain Speed Range Limited Due to Cold Transmission Oil"
+  },
+  {
+    "code": "E1405",
+    "description": "Coupled Engine Speed Mismatch"
+  },
+  {
+    "code": "E1407",
+    "description": "High Aftertreatment #1 Intake O2 Concentration"
+  },
+  {
+    "code": "E1408",
+    "description": "High Aftertreatment #1 Outlet O2 Concentration"
+  },
+  {
+    "code": "E1409",
+    "description": "Low Motor Power Factor"
+  },
+  {
+    "code": "E1410",
+    "description": "Invalid Aftertreatment #1 SCR Conversion Efficiency"
+  },
+  {
+    "code": "E1411",
+    "description": "Invalid Aftertreatment #2 SCR Conversion Efficiency"
+  },
+  {
+    "code": "E1412",
+    "description": "High Phase Module #1 A/B Temperature"
+  },
+  {
+    "code": "E1413",
+    "description": "High Phase Module #2 A/B Temperature"
+  },
+  {
+    "code": "E1414",
+    "description": "High Trolley Voltage"
+  },
+  {
+    "code": "E1415",
+    "description": "Low Trolley Voltage"
+  },
+  {
+    "code": "E1416",
+    "description": "High Trolley Input Current"
+  },
+  {
+    "code": "E1417",
+    "description": "Low Trolley Input Current"
+  },
+  {
+    "code": "E1418",
+    "description": "Trolley Contactor #1 Signal Mismatch"
+  },
+  {
+    "code": "E1419",
+    "description": "Trolley Contactor #2 Signal Mismatch"
+  },
+  {
+    "code": "E1420",
+    "description": "Pantograph #1 Signal Mismatch"
+  },
+  {
+    "code": "E1421",
+    "description": "Pantograph #2 Signal Mismatch"
+  },
+  {
+    "code": "E1422",
+    "description": "High Trolley Cabinet Temperature"
+  },
+  {
+    "code": "E1423",
+    "description": "Hydraulic Charge Filter Plugged"
+  },
+  {
+    "code": "E1424",
+    "description": "Drive Motor Speed Not Responding to Command"
+  },
+  {
+    "code": "E1425",
+    "description": "Left Drive Motor Speed Not Responding to Command"
+  },
+  {
+    "code": "E1426",
+    "description": "Right Drive Motor Speed Not Responding to Command"
+  },
+  {
+    "code": "E1427",
+    "description": "Aftertreatment #1 SCR Dosing Pump Temperature Not Responding"
+  },
+  {
+    "code": "E1428",
+    "description": "Generator Excitation Field Regulator Current Not Responding to Command"
+  },
+  {
+    "code": "E1429",
+    "description": "High Water in Fuel"
+  },
+  {
+    "code": "E1430",
+    "description": "High Aftertreatment #1 Diesel Exhaust Fluid Controller Temperature"
+  },
+  {
+    "code": "E1431",
+    "description": "Invalid Aftertreatment #1 Intake NOx Level"
+  },
+  {
+    "code": "E1432",
+    "description": "Invalid Aftertreatment #1 Outlet #1 NOx Level"
+  },
+  {
+    "code": "E1433",
+    "description": "Steering Lever Has Not Been Aligned to Machine Articulation Angle"
+  },
+  {
+    "code": "E1434",
+    "description": "Operator Seat Belt Unfastened"
+  },
+  {
+    "code": "E1435",
+    "description": "High Swing Accumulator #1 Gas Pressure"
+  },
+  {
+    "code": "E1436",
+    "description": "High Swing Accumulator #2 Gas Pressure"
+  },
+  {
+    "code": "E1437",
+    "description": "Low Swing Accumulator #1 Gas Pressure"
+  },
+  {
+    "code": "E1438",
+    "description": "Low Swing Accumulator #2 Gas Pressure"
+  },
+  {
+    "code": "E1439",
+    "description": "Tire Pressure System Not Responding to Command"
+  },
+  {
+    "code": "E1440",
+    "description": "Low Separate Circuit Coolant Pressure"
+  },
+  {
+    "code": "E1441",
+    "description": "Aftertreatment #1 Diesel Exhaust Fluid Tank Temperature Not Responding"
+  },
+  {
+    "code": "E1442",
+    "description": "Stabilizers Not Fully Stowed While Transmission in Gear"
+  },
+  {
+    "code": "E1443",
+    "description": "Excessive Brake Pump Charge Cycling"
+  },
+  {
+    "code": "E2000",
+    "description": "Pump to Bucket Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2001",
+    "description": "Pump to Bucket Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2002",
+    "description": "Pump to Boom Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2003",
+    "description": "Pump to Boom Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2004",
+    "description": "Pump to Stick Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2005",
+    "description": "Pump to Stick Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2006",
+    "description": "Pump to Swing Motor Left Spool Not Responding to Command"
+  },
+  {
+    "code": "E2007",
+    "description": "Pump to Swing Motor Right Spool Not Responding to Command"
+  },
+  {
+    "code": "E2008",
+    "description": "Pump to Right Travel Forward Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2009",
+    "description": "Pump to Right Travel Backward Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2010",
+    "description": "Pump to Left Travel Forward Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2011",
+    "description": "Pump to Left Travel Backward Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2012",
+    "description": "Pump to Attachment #1 Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2013",
+    "description": "Pump to Attachment #1 Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2014",
+    "description": "Pump to Attachment #2 Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2015",
+    "description": "Pump to Attachment #2 Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2016",
+    "description": "Pump to Attachment #3 Rod End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2017",
+    "description": "Pump to Attachment #3 Head End Spool Not Responding to Command"
+  },
+  {
+    "code": "E2018",
+    "description": "Bucket Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2019",
+    "description": "Bucket Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2020",
+    "description": "Boom Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2021",
+    "description": "Boom Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2022",
+    "description": "Stick Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2023",
+    "description": "Stick Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2024",
+    "description": "Swing Motor Left to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2025",
+    "description": "Swing Motor Right to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2026",
+    "description": "Right Travel Forward Motor to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2027",
+    "description": "Right Travel Backward Motor to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2028",
+    "description": "Left Travel Forward Motor to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2029",
+    "description": "Left Travel Backward Motor to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2030",
+    "description": "Standard Attachment Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2031",
+    "description": "Standard Attachment Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2032",
+    "description": "Auxiliary #1 Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2033",
+    "description": "Auxiliary #1 Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2034",
+    "description": "Auxiliary #2 Rod End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2035",
+    "description": "Auxiliary #2 Head End to Tank Spool Not Responding to Command"
+  },
+  {
+    "code": "E2036",
+    "description": "Pump to Bucket Rod End Spool Sticking"
+  },
+  {
+    "code": "E2037",
+    "description": "Pump to Bucket Head End Spool Sticking"
+  },
+  {
+    "code": "E2038",
+    "description": "Pump to Boom Rod End Spool Sticking"
+  },
+  {
+    "code": "E2039",
+    "description": "Pump to Boom Head End Spool Sticking"
+  },
+  {
+    "code": "E2040",
+    "description": "Pump to Stick Rod End Spool Sticking"
+  },
+  {
+    "code": "E2041",
+    "description": "Pump to Stick Head End Spool Sticking"
+  },
+  {
+    "code": "E2042",
+    "description": "Pump to Swing Motor Left Spool Sticking"
+  },
+  {
+    "code": "E2043",
+    "description": "Pump to Swing Motor Right Spool Sticking"
+  },
+  {
+    "code": "E2044",
+    "description": "Pump to Right Travel Forward Motor Spool Sticking"
+  },
+  {
+    "code": "E2045",
+    "description": "Pump to Right Travel Backward Motor Spool Sticking"
+  },
+  {
+    "code": "E2046",
+    "description": "Pump to Left Travel Forward Motor Spool Sticking"
+  },
+  {
+    "code": "E2047",
+    "description": "Pump to Left Travel Backward Motor Spool Sticking"
+  },
+  {
+    "code": "E2048",
+    "description": "Pump to Standard Attachment Rod End Spool Sticking"
+  },
+  {
+    "code": "E2049",
+    "description": "Pump to Standard Attachment Head End Spool Sticking"
+  },
+  {
+    "code": "E2050",
+    "description": "Pump to Attachment #1 Rod End Spool Sticking"
+  },
+  {
+    "code": "E2051",
+    "description": "Pump to Attachment #1 Head End Spool Sticking"
+  },
+  {
+    "code": "E2052",
+    "description": "Pump to Attachment #2 Rod End Spool Sticking"
+  },
+  {
+    "code": "E2053",
+    "description": "Pump to Attachment #2 Head End Spool Sticking"
+  },
+  {
+    "code": "E2054",
+    "description": "Bucket Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2055",
+    "description": "Bucket Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2056",
+    "description": "Boom Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2057",
+    "description": "Boom Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2058",
+    "description": "Stick Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2059",
+    "description": "Stick Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2060",
+    "description": "Swing Motor Left to Tank Spool Sticking"
+  },
+  {
+    "code": "E2061",
+    "description": "Swing Motor Right to Tank Spool Sticking"
+  },
+  {
+    "code": "E2062",
+    "description": "Right Travel Forward Motor to Tank Spool Sticking"
+  },
+  {
+    "code": "E2063",
+    "description": "Right Travel Backward Motor to Tank Spool Sticking"
+  },
+  {
+    "code": "E2064",
+    "description": "Left Travel Forward Motor to Tank Spool Sticking"
+  },
+  {
+    "code": "E2065",
+    "description": "Left Travel Backward Motor to Tank Spool Sticking"
+  },
+  {
+    "code": "E2066",
+    "description": "Standard Attachment Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2067",
+    "description": "Standard Attachment Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2068",
+    "description": "Attachment #1 Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2069",
+    "description": "Attachment #1 Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2070",
+    "description": "Attachment #2 Rod End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2071",
+    "description": "Attachment #2 Head End to Tank Spool Sticking"
+  },
+  {
+    "code": "E2072",
+    "description": "Screed Left Material Height Sensor Signal Out of Range"
+  },
+  {
+    "code": "E2073",
+    "description": "Screed Right Material Height Sensor Signal Out of Range"
+  },
+  {
+    "code": "E2074",
+    "description": "Engine Shutdown Due to Diagnostic"
+  },
+  {
+    "code": "E2075",
+    "description": "Winch Low Speed Lock Switch Depressed At Inappropriate Time"
+  },
+  {
+    "code": "E2076",
+    "description": "Auto Blade Assist Switch Depressed at Inappropriate Time"
+  },
+  {
+    "code": "E2077",
+    "description": "Auto Carry Switch Depressed at Inappropriate Time"
+  },
+  {
+    "code": "E2078",
+    "description": "Steering Control Out Of Neutral At Inappropriate Time"
+  },
+  {
+    "code": "E2079",
+    "description": "Low Left Front Suspension Cylinder Pressure"
+  },
+  {
+    "code": "E2080",
+    "description": "Low Right Front Suspension Cylinder Pressure"
+  },
+  {
+    "code": "E2081",
+    "description": "Low Left Rear Suspension Cylinder Pressure"
+  },
+  {
+    "code": "E2082",
+    "description": "Low Right Rear Suspension Cylinder Pressure"
+  },
+  {
+    "code": "E2083",
+    "description": "Payload Memory Low"
+  },
+  {
+    "code": "E2085",
+    "description": "Invalid Articulation Response Detected"
+  },
+  {
+    "code": "E2086",
+    "description": "Hydraulic Fan Return Filter Plugged"
+  },
+  {
+    "code": "E2087",
+    "description": "Air Intake Shutoff Closed"
+  },
+  {
+    "code": "E2088",
+    "description": "Air Intake Shutoff Detection Circuit Detected but Not Installed"
+  },
+  {
+    "code": "E2089",
+    "description": "Oil Renewal System Cannot Operate"
+  },
+  {
+    "code": "E2090",
+    "description": "Machine Motion Restricted While Steering Wheel is in Stowed Position"
+  },
+  {
+    "code": "E2091",
+    "description": "Steering Wheel Stowed While Machine is in Motion"
+  },
+  {
+    "code": "E2092",
+    "description": "Auto Blade Assist Disabled due to System Fault"
+  },
+  {
+    "code": "E2093",
+    "description": "Moisture Detected In Fuel"
+  },
+  {
+    "code": "E2094",
+    "description": "AutoReturn Disabled due to System Fault"
+  },
+  {
+    "code": "E2095",
+    "description": "AutoSpread Disabled due to System Fault"
+  },
+  {
+    "code": "E2096",
+    "description": "Low Engine Oil Refill Tank Level"
+  },
+  {
+    "code": "E2097",
+    "description": "Swing Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2098",
+    "description": "Right Travel Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2099",
+    "description": "Left Travel Motor Spool Not Responding to Command"
+  },
+  {
+    "code": "E2100",
+    "description": "Hydraulic Pump #1 Control Spool Not Responding to Command"
+  },
+  {
+    "code": "E2101",
+    "description": "Hydraulic Pump #2 Control Spool Not Responding to Command"
+  },
+  {
+    "code": "E2102",
+    "description": "Combining Spool Not Responding to Command"
+  },
+  {
+    "code": "E2103",
+    "description": "Swing Motor Spool Sticking"
+  },
+  {
+    "code": "E2104",
+    "description": "Right Travel Motor Spool Sticking"
+  },
+  {
+    "code": "E2105",
+    "description": "Left Travel Motor Spool Sticking"
+  },
+  {
+    "code": "E2106",
+    "description": "Hydraulic Pump #1 Control Spool Sticking"
+  },
+  {
+    "code": "E2107",
+    "description": "Hydraulic Pump #2 Control Spool Sticking"
+  },
+  {
+    "code": "E2108",
+    "description": "Combining Spool Sticking"
+  },
+  {
+    "code": "E2109",
+    "description": "Secondary ECM Took Control"
+  },
+  {
+    "code": "E2110",
+    "description": "Left Front Charge Filter Plugged"
+  },
+  {
+    "code": "E2111",
+    "description": "Right Front Charge Filter Plugged"
+  },
+  {
+    "code": "E2112",
+    "description": "Low Engine Coolant Pressure"
+  },
+  {
+    "code": "E2113",
+    "description": "Low Aftercooler Coolant Pressure"
+  },
+  {
+    "code": "E2114",
+    "description": "Swing Angle Out of Normal Operating Range"
+  },
+  {
+    "code": "E2115",
+    "description": "Implements Disabled Due to System Fault"
+  },
+  {
+    "code": "E2116",
+    "description": "High Implement Pilot Oil Pressure"
+  },
+  {
+    "code": "E2117",
+    "description": "Low Implement Pilot Oil Pressure"
+  },
+  {
+    "code": "E2118",
+    "description": "High Steering Pilot Oil Pressure"
+  },
+  {
+    "code": "E2119",
+    "description": "Low Steering Pilot Oil Pressure"
+  },
+  {
+    "code": "E2120",
+    "description": "Steering Tank Case Drain Oil Filter Plugged"
+  },
+  {
+    "code": "E2121",
+    "description": "Steering Pilot Oil Filter Plugged"
+  },
+  {
+    "code": "E2122",
+    "description": "Transmission Left Oil Filter Plugged"
+  },
+  {
+    "code": "E2123",
+    "description": "Transmission Right Oil Filter Plugged"
+  },
+  {
+    "code": "E2124",
+    "description": "Low Front Brake Accumulator Pressure"
+  },
+  {
+    "code": "E2125",
+    "description": "Low Rear Brake Accumulator Pressure"
+  },
+  {
+    "code": "E2126",
+    "description": "Payload Overload Limit Exceeded"
+  },
+  {
+    "code": "E2127",
+    "description": "Left Air Filter Restricted"
+  },
+  {
+    "code": "E2128",
+    "description": "Right Air Filter Restricted"
+  },
+  {
+    "code": "E2129",
+    "description": "High Front Axle Oil Temperature"
+  },
+  {
+    "code": "E2130",
+    "description": "High Rear Axle Oil Temperature"
+  },
+  {
+    "code": "E2131",
+    "description": "Geographical Inclusive Zone Boundary Violation"
+  },
+  {
+    "code": "E2132",
+    "description": "Geographical Exclusive Zone Boundary Violation"
+  },
+  {
+    "code": "E2133",
+    "description": "Operation Time Boundary Violation"
+  },
+  {
+    "code": "E2134",
+    "description": "Low Primary Steering Pressure"
+  },
+  {
+    "code": "E2135",
+    "description": "Parameter Translation File Invalid"
+  },
+  {
+    "code": "E2136",
+    "description": "AutoCarry Disabled Due to System Fault"
+  },
+  {
+    "code": "E2137",
+    "description": "AutoCarry Inhibited Due To Low Engine Speed"
+  },
+  {
+    "code": "E2138",
+    "description": "Payload Memory Full"
+  },
+  {
+    "code": "E2139",
+    "description": "Snapshot Memory Full"
+  },
+  {
+    "code": "E2140",
+    "description": "Powertrain Limited Due to System Fault"
+  },
+  {
+    "code": "E2141",
+    "description": "Low Steering Oil Level"
+  },
+  {
+    "code": "E2142",
+    "description": "High Steering Oil Temperature"
+  },
+  {
+    "code": "E2143",
+    "description": "Low Engine Coolant Level"
+  },
+  {
+    "code": "E2144",
+    "description": "Low Front Brake Lube Oil Pressure"
+  },
+  {
+    "code": "E2145",
+    "description": "Low Rear Brake Lube Oil Pressure"
+  },
+  {
+    "code": "E2146",
+    "description": "Implement Tank Return Filter Plugged"
+  },
+  {
+    "code": "E2147",
+    "description": "Implement Tank Case Drain Filter Plugged"
+  },
+  {
+    "code": "E2148",
+    "description": "High Lift Cylinder Head End Pressure"
+  },
+  {
+    "code": "E2149",
+    "description": "High Tilt Cylinder Head End Pressure"
+  },
+  {
+    "code": "E2150",
+    "description": "Low Windshield Washer Fluid Level"
+  },
+  {
+    "code": "E2151",
+    "description": "Downshift Inhibited"
+  },
+  {
+    "code": "E2152",
+    "description": "Lockup Clutch Disabled Due to System Fault"
+  },
+  {
+    "code": "E2153",
+    "description": "Auto Lube Inhibited Due To Engine Speed"
+  },
+  {
+    "code": "E2154",
+    "description": "Transmission Neutralized Due to Parking Brake Applied"
+  },
+  {
+    "code": "E2155",
+    "description": "Incorrect Gear for AutoCarry"
+  },
+  {
+    "code": "E2156",
+    "description": "AccuGrade Disabled Due To System Fault"
+  },
+  {
+    "code": "E2157",
+    "description": "Starter Disabled Due to Transmission Not in Neutral"
+  },
+  {
+    "code": "E2158",
+    "description": "Starter Disabled Due to High System Voltage"
+  },
+  {
+    "code": "E2159",
+    "description": "High Generator Power Converter Temperature"
+  },
+  {
+    "code": "E2160",
+    "description": "Machine Operation Attempted Outside Security Bypass Period"
+  },
+  {
+    "code": "E2161",
+    "description": "Low Left Steering Oil Pressure"
+  },
+  {
+    "code": "E2162",
+    "description": "Low Center Steering Oil Pressure"
+  },
+  {
+    "code": "E2163",
+    "description": "High Turbocharger Turbine Intake Differential Temperature"
+  },
+  {
+    "code": "E2167",
+    "description": "Lift Kickout Disabled Due to System Fault"
+  },
+  {
+    "code": "E2168",
+    "description": "Tilt Kickout Disabled Due to System Fault"
+  },
+  {
+    "code": "E2169",
+    "description": "Powertrain Disabled Due to System Fault"
+  },
+  {
+    "code": "E2170",
+    "description": "Implement Limited Due to System Fault"
+  },
+  {
+    "code": "E2171",
+    "description": "High Engine Coolant Pump Outlet Temperature"
+  },
+  {
+    "code": "E2172",
+    "description": "Low Fuel Transfer Pump Inlet Pressure"
+  },
+  {
+    "code": "E2173",
+    "description": "Transmission Not In Neutral at Startup"
+  },
+  {
+    "code": "E2174",
+    "description": "Parking Brake Switch Off At Inappropriate Time"
+  },
+  {
+    "code": "E2175",
+    "description": "Low Urea Injection Air Pressure"
+  },
+  {
+    "code": "E2176",
+    "description": "Low Urea Level"
+  },
+  {
+    "code": "E2177",
+    "description": "High Catalyst Differential Pressure"
+  },
+  {
+    "code": "E2201",
+    "description": "Transmission Slip Detected in First Forward Gear"
+  },
+  {
+    "code": "E2202",
+    "description": "Transmission Slip Detected in Second Forward Gear"
+  },
+  {
+    "code": "E2203",
+    "description": "Transmission Slip Detected in Third Forward Gear"
+  },
+  {
+    "code": "E2204",
+    "description": "Transmission Slip Detected in Fourth Forward Gear"
+  },
+  {
+    "code": "E2205",
+    "description": "Transmission Slip Detected in Fifth Forward Gear"
+  },
+  {
+    "code": "E2206",
+    "description": "Transmission Slip Detected in Sixth Forward Gear"
+  },
+  {
+    "code": "E2207",
+    "description": "Transmission Slip Detected in Seventh Forward Gear"
+  },
+  {
+    "code": "E2208",
+    "description": "Transmission Slip Detected in Eighth Forward Gear"
+  },
+  {
+    "code": "E2209",
+    "description": "Transmission Slip Detected in Ninth Forward Gear"
+  },
+  {
+    "code": "E2210",
+    "description": "Transmission Slip Detected in Tenth Forward Gear"
+  },
+  {
+    "code": "E2211",
+    "description": "Transmission Slip Detected in Eleventh Forward Gear"
+  },
+  {
+    "code": "E2212",
+    "description": "Transmission Slip Detected in Twelfth Forward Gear"
+  },
+  {
+    "code": "E2213",
+    "description": "Transmission Slip Detected in Thirteenth Forward Gear"
+  },
+  {
+    "code": "E2214",
+    "description": "Transmission Slip Detected in Fourteenth Forward Gear"
+  },
+  {
+    "code": "E2215",
+    "description": "Transmission Slip Detected in Fifteenth Forward Gear"
+  },
+  {
+    "code": "E2216",
+    "description": "Transmission Slip Detected in Sixteenth Forward Gear"
+  },
+  {
+    "code": "E2301",
+    "description": "Transmission Slip Detected in First Reverse Gear"
+  },
+  {
+    "code": "E2302",
+    "description": "Transmission Slip Detected in Second Reverse Gear"
+  },
+  {
+    "code": "E2303",
+    "description": "Transmission Slip Detected in Third Reverse Gear"
+  },
+  {
+    "code": "E2304",
+    "description": "Transmission Slip Detected in Fourth Reverse Gear"
+  },
+  {
+    "code": "E2305",
+    "description": "Transmission Slip Detected in Fifth Reverse Gear"
+  },
+  {
+    "code": "E2306",
+    "description": "Transmission Slip Detected in Sixth Reverse Gear"
+  },
+  {
+    "code": "E3287",
+    "description": "High Left Final Drive Lube Pressure"
+  },
+  {
+    "code": "E3288",
+    "description": "High Right Final Drive Lube Pressure"
+  },
+  {
+    "code": "E10000",
+    "description": "Engineering Data Gathering Condition Occurred"
+  },
+  {
+    "code": "E10001",
+    "description": "Engineering Data Gathering Condition #1 Occurred"
+  },
+  {
+    "code": "E10002",
+    "description": "Engineering Data Gathering Condition #2 Occurred"
+  },
+  {
+    "code": "E10003",
+    "description": "Engineering Data Gathering Condition #3 Occurred"
+  },
+  {
+    "code": "E10004",
+    "description": "Engineering Data Gathering Condition #4 Occurred"
+  },
+  {
+    "code": "E10005",
+    "description": "Engineering Data Gathering Condition #5 Occurred"
+  },
+  {
+    "code": "E10006",
+    "description": "Engineering Data Gathering Condition #6 Occurred"
+  },
+  {
+    "code": "E10007",
+    "description": "Engineering Data Gathering Condition #7 Occurred"
+  },
+  {
+    "code": "E10008",
+    "description": "Engineering Data Gathering Condition #8 Occurred"
+  },
+  {
+    "code": "E10009",
+    "description": "Engineering Data Gathering Condition #9 Occurred"
+  },
+  {
+    "code": "E10010",
+    "description": "Engineering Data Gathering Condition #10 Occurred"
+  },
+  {
+    "code": "E10011",
+    "description": "Engineering Data Gathering Condition #11 Occurred"
+  },
+  {
+    "code": "E10012",
+    "description": "Engineering Data Gathering Condition #12 Occurred"
+  },
+  {
+    "code": "E10013",
+    "description": "Engineering Data Gathering Condition #13 Occurred"
+  },
+  {
+    "code": "E10014",
+    "description": "Engineering Data Gathering Condition #14 Occurred"
+  },
+  {
+    "code": "E10015",
+    "description": "Engineering Data Gathering Condition #15 Occurred"
+  },
+  {
+    "code": "E10016",
+    "description": "Engineering Data Gathering Condition #16 Occurred"
+  },
+  {
+    "code": "E10017",
+    "description": "Engineering Data Gathering Condition #17 Occurred"
+  },
+  {
+    "code": "E10018",
+    "description": "Engineering Data Gathering Condition #18 Occurred"
+  },
+  {
+    "code": "E10019",
+    "description": "Engineering Data Gathering Condition #19 Occurred"
+  },
+  {
+    "code": "E10020",
+    "description": "Engineering Data Gathering Condition #20 Occurred"
+  },
+  {
+    "code": "E10021",
+    "description": "Engineering Data Gathering Condition #21 Occurred"
+  },
+  {
+    "code": "E10022",
+    "description": "Engineering Data Gathering Condition #22 Occurred"
+  },
+  {
+    "code": "E10023",
+    "description": "Engineering Data Gathering Condition #23 Occurred"
+  },
+  {
+    "code": "E10024",
+    "description": "Engineering Data Gathering Condition #24 Occurred"
+  },
+  {
+    "code": "E10025",
+    "description": "Engineering Data Gathering Condition #25 Occurred"
+  },
+  {
+    "code": "E10026",
+    "description": "Engineering Data Gathering Condition #26 Occurred"
+  },
+  {
+    "code": "E10027",
+    "description": "Engineering Data Gathering Condition #27 Occurred"
+  },
+  {
+    "code": "E10028",
+    "description": "Engineering Data Gathering Condition #28 Occurred"
+  },
+  {
+    "code": "E10029",
+    "description": "Engineering Data Gathering Condition #29 Occurred"
+  },
+  {
+    "code": "E10030",
+    "description": "Engineering Data Gathering Condition #30 Occurred"
+  },
+  {
+    "code": "E10031",
+    "description": "Engineering Data Gathering Condition #31 Occurred"
+  },
+  {
+    "code": "E10032",
+    "description": "Engineering Data Gathering Condition #32 Occurred"
+  },
+  {
+    "code": "E10033",
+    "description": "Engineering Data Gathering Condition #33 Occurred"
+  },
+  {
+    "code": "E10034",
+    "description": "Engineering Data Gathering Condition #34 Occurred"
+  },
+  {
+    "code": "E10035",
+    "description": "Engineering Data Gathering Condition #35 Occurred"
+  },
+  {
+    "code": "E10036",
+    "description": "Engineering Data Gathering Condition #36 Occurred"
+  },
+  {
+    "code": "E10037",
+    "description": "Engineering Data Gathering Condition #37 Occurred"
+  },
+  {
+    "code": "E10038",
+    "description": "Engineering Data Gathering Condition #38 Occurred"
+  },
+  {
+    "code": "E10039",
+    "description": "Engineering Data Gathering Condition #39 Occurred"
+  },
+  {
+    "code": "E10040",
+    "description": "Engineering Data Gathering Condition #40 Occurred"
+  },
+  {
+    "code": "E10041",
+    "description": "Engineering Data Gathering Condition #41 Occurred"
+  },
+  {
+    "code": "E10042",
+    "description": "Engineering Data Gathering Condition #42 Occurred"
+  },
+  {
+    "code": "E10043",
+    "description": "Engineering Data Gathering Condition #43 Occurred"
+  },
+  {
+    "code": "E10044",
+    "description": "Engineering Data Gathering Condition #44 Occurred"
+  },
+  {
+    "code": "E10045",
+    "description": "Engineering Data Gathering Condition #45 Occurred"
+  },
+  {
+    "code": "E10046",
+    "description": "Engineering Data Gathering Condition #46 Occurred"
+  },
+  {
+    "code": "E10047",
+    "description": "Engineering Data Gathering Condition #47 Occurred"
+  },
+  {
+    "code": "E10048",
+    "description": "Engineering Data Gathering Condition #48 Occurred"
+  },
+  {
+    "code": "E10049",
+    "description": "Engineering Data Gathering Condition #49 Occurred"
+  },
+  {
+    "code": "E10050",
+    "description": "Engineering Data Gathering Condition #50 Occurred"
+  }
+]

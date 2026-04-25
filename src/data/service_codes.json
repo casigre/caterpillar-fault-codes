@@ -1,0 +1,18 @@
+[
+  {
+    "code": "1939",
+    "description": "data-link/\" data-type=\"page\" data-id=\"30\">"
+  },
+  {
+    "code": "J1939",
+    "description": "FMI)"
+  },
+  {
+    "code": "10",
+    "description": "c-12-c-15-c-16-and-c-18-flash-codes/\" data-type=\"page\" data-id=\"102\">"
+  },
+  {
+    "code": "110",
+    "description": "03 (PID-FMI)fault code and a 110-04 (PID-FMI) fault code. Flash codes should not be used for troubleshooting."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "code": "100",
+    "description": "03 “Engine Oil Pressure – Voltage Above Normal”"
+  },
+  {
+    "code": "0",
+    "description": "High"
+  },
+  {
+    "code": "1",
+    "description": "Low"
+  },
+  {
+    "code": "2",
+    "description": "Erratic, Intermittent, or Incorrect"
+  },
+  {
+    "code": "3",
+    "description": "Voltage Above Normal"
+  },
+  {
+    "code": "4",
+    "description": "Voltage Below Normal"
+  },
+  {
+    "code": "5",
+    "description": "Current Below Normal"
+  },
+  {
+    "code": "6",
+    "description": "Current Above Normal"
+  },
+  {
+    "code": "7",
+    "description": "Not Responding Properly"
+  },
+  {
+    "code": "8",
+    "description": "Abnormal Frequency, Pulse Width, or Period"
+  },
+  {
+    "code": "9",
+    "description": "Abnormal Update Rate"
+  },
+  {
+    "code": "10",
+    "description": "Abnormal Rate of Change"
+  },
+  {
+    "code": "11",
+    "description": "Other Failure Mode"
+  },
+  {
+    "code": "12",
+    "description": "Failure"
+  },
+  {
+    "code": "13",
+    "description": "Out of Calibration"
+  },
+  {
+    "code": "14",
+    "description": "Special Instruction"
+  },
+  {
+    "code": "19",
+    "description": "Data Error"
+  },
+  {
+    "code": "20",
+    "description": "Data Drifted High"
+  },
+  {
+    "code": "21",
+    "description": "Data Drifted Low"
+  }
+]

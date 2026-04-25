@@ -1,0 +1,1110 @@
+[
+  {
+    "code": "9",
+    "description": "255)"
+  },
+  {
+    "code": "J1939",
+    "description": "(256-1024)"
+  },
+  {
+    "code": "9",
+    "description": "Handheld Service Tool (CDL)"
+  },
+  {
+    "code": "10",
+    "description": "Digital Diagnostic Tool (CDL)"
+  },
+  {
+    "code": "11",
+    "description": "Communication Adapter (CDL)"
+  },
+  {
+    "code": "12",
+    "description": "Electronic Control Analyzer Programmer (CDL)"
+  },
+  {
+    "code": "13",
+    "description": "Cat ® Electronic Technician (CDL)"
+  },
+  {
+    "code": "14",
+    "description": "Electronic Ignition System (CDL)"
+  },
+  {
+    "code": "15",
+    "description": "Spark Ignited Engine Timing Control (CDL)"
+  },
+  {
+    "code": "17",
+    "description": "34XX SI Engine Control (CDL)"
+  },
+  {
+    "code": "18",
+    "description": "35XX SI Engine Control (CDL)"
+  },
+  {
+    "code": "19",
+    "description": "36XX SI Engine Control (CDL)"
+  },
+  {
+    "code": "20",
+    "description": "Torsional Control (CDL)"
+  },
+  {
+    "code": "21",
+    "description": "G3600 I/O Module (CDL)"
+  },
+  {
+    "code": "22",
+    "description": "G3600 Pressure Module (CDL)"
+  },
+  {
+    "code": "23",
+    "description": "Detonation Module (CDL)"
+  },
+  {
+    "code": "25",
+    "description": "Ether Aid Control (CDL)"
+  },
+  {
+    "code": "26",
+    "description": "CMS (CDL)"
+  },
+  {
+    "code": "27",
+    "description": "Transmission/Chassis Control (CDL)"
+  },
+  {
+    "code": "28",
+    "description": "Traction Aid Control (CDL)"
+  },
+  {
+    "code": "29",
+    "description": "Computerized Profiler Control (CDL)"
+  },
+  {
+    "code": "30",
+    "description": "Caterpillar ® Monitoring System (CDL)"
+  },
+  {
+    "code": "31",
+    "description": "Electronic Scraper Transmission Control (CDL)"
+  },
+  {
+    "code": "33",
+    "description": "Engine Control #2 (CDL)"
+  },
+  {
+    "code": "34",
+    "description": "Engine Control #3 (CDL)"
+  },
+  {
+    "code": "35",
+    "description": "Engine Control #4 (CDL)"
+  },
+  {
+    "code": "36",
+    "description": "Engine Control #1 (CDL)"
+  },
+  {
+    "code": "37",
+    "description": "Engine Control #5 (CDL)"
+  },
+  {
+    "code": "38",
+    "description": "Engine Control #6 (CDL)"
+  },
+  {
+    "code": "39",
+    "description": "Machine Control Module (CDL)"
+  },
+  {
+    "code": "40",
+    "description": "Engine Control #7 (CDL)"
+  },
+  {
+    "code": "41",
+    "description": "Engine Control #8 (CDL)"
+  },
+  {
+    "code": "42",
+    "description": "Engine Control #9 (CDL)"
+  },
+  {
+    "code": "43",
+    "description": "Engine Control #10 (CDL)"
+  },
+  {
+    "code": "47",
+    "description": "Backup Engine Control (CDL)"
+  },
+  {
+    "code": "49",
+    "description": "VIMS Main Module (CDL)"
+  },
+  {
+    "code": "50",
+    "description": "VIMS Analysis Module (CDL)"
+  },
+  {
+    "code": "51",
+    "description": "VIDS Main Module (CDL)"
+  },
+  {
+    "code": "52",
+    "description": "Graphical Display Module #2 (CDL)"
+  },
+  {
+    "code": "53",
+    "description": "Graphical Display Module (CDL)"
+  },
+  {
+    "code": "54",
+    "description": "Caterpillar ® Monitoring System #2 (CDL)"
+  },
+  {
+    "code": "57",
+    "description": "Interface Module #1 (CDL)"
+  },
+  {
+    "code": "58",
+    "description": "Interface Module #2 (CDL)"
+  },
+  {
+    "code": "59",
+    "description": "Interface Module #3 (CDL)"
+  },
+  {
+    "code": "60",
+    "description": "Interface Module #4 (CDL)"
+  },
+  {
+    "code": "61",
+    "description": "Data Acquisition Module (CDL)"
+  },
+  {
+    "code": "65",
+    "description": "Input/Output Module #1 (CDL)"
+  },
+  {
+    "code": "66",
+    "description": "Input/Output Module #2 (CDL)"
+  },
+  {
+    "code": "67",
+    "description": "Input/Output Module #3 (CDL)"
+  },
+  {
+    "code": "68",
+    "description": "Input/Output Module #4 (CDL)"
+  },
+  {
+    "code": "73",
+    "description": "Auto Ride/2-speed Fan Control (CDL)"
+  },
+  {
+    "code": "74",
+    "description": "Payload Control System (CDL)"
+  },
+  {
+    "code": "75",
+    "description": "All-Wheel Drive Control (CDL)"
+  },
+  {
+    "code": "76",
+    "description": "DeNOx Control (CDL)"
+  },
+  {
+    "code": "77",
+    "description": "DeNOx Display (CDL)"
+  },
+  {
+    "code": "78",
+    "description": "Hitch Control (CDL)"
+  },
+  {
+    "code": "79",
+    "description": "Hydrostatic Transmission Control (CDL)"
+  },
+  {
+    "code": "81",
+    "description": "Transmission Control (CDL)"
+  },
+  {
+    "code": "82",
+    "description": "Electronic Implement Control (CDL)"
+  },
+  {
+    "code": "83",
+    "description": "Automatic Retarder Control (CDL)"
+  },
+  {
+    "code": "84",
+    "description": "Paver Burner Control (CDL)"
+  },
+  {
+    "code": "85",
+    "description": "Engine Fan Control (CDL)"
+  },
+  {
+    "code": "86",
+    "description": "Global Positioning System Interface Module (CDL)"
+  },
+  {
+    "code": "87",
+    "description": "Chassis Control Module (CDL)"
+  },
+  {
+    "code": "88",
+    "description": "Generator Set Control #1 (CDL)"
+  },
+  {
+    "code": "89",
+    "description": "Generator Set Control #2 (CDL)"
+  },
+  {
+    "code": "90",
+    "description": "Generator Set Control #3 (CDL)"
+  },
+  {
+    "code": "91",
+    "description": "Generator Set Control #4 (CDL)"
+  },
+  {
+    "code": "92",
+    "description": "Generator Set Control #5 (CDL)"
+  },
+  {
+    "code": "93",
+    "description": "Generator Set Control #6 (CDL)"
+  },
+  {
+    "code": "94",
+    "description": "Generator Set Control #7 (CDL)"
+  },
+  {
+    "code": "95",
+    "description": "Generator Set Control #8 (CDL)"
+  },
+  {
+    "code": "97",
+    "description": "Customer Communication Module (CDL)"
+  },
+  {
+    "code": "98",
+    "description": "Customer Communication Module Special (CDL)"
+  },
+  {
+    "code": "99",
+    "description": "Programmable Relay Control Module (CDL)"
+  },
+  {
+    "code": "100",
+    "description": "Engine Vision Display (CDL)"
+  },
+  {
+    "code": "101",
+    "description": "Engine Vision Interface Module (CDL)"
+  },
+  {
+    "code": "102",
+    "description": "Customer Communication Module #2 (CDL)"
+  },
+  {
+    "code": "103",
+    "description": "Remote Display #2 (CDL)"
+  },
+  {
+    "code": "104",
+    "description": "Group ID for ICSM (CDL)"
+  },
+  {
+    "code": "105",
+    "description": "Hydraulic Pump Control (CDL)"
+  },
+  {
+    "code": "106",
+    "description": "Electro-hydraulic Control Module (CDL)"
+  },
+  {
+    "code": "107",
+    "description": "Integrated Temperature Sensing Module #2/Engine Sensing Module #2 (CDL)"
+  },
+  {
+    "code": "108",
+    "description": "Versatile Control Module(CDL)"
+  },
+  {
+    "code": "109",
+    "description": "Integrated Combustion Sensing Module #1 (CDL)"
+  },
+  {
+    "code": "110",
+    "description": "Integrated Combustion Sensing Module #2 (CDL)"
+  },
+  {
+    "code": "111",
+    "description": "Integrated Temperature Sensing Module/Engine Sensing Module (CDL)"
+  },
+  {
+    "code": "113",
+    "description": "Track Type Tractor (TTT) Transmission Control (CDL)"
+  },
+  {
+    "code": "114",
+    "description": "Grade Slope Control (CDL)"
+  },
+  {
+    "code": "115",
+    "description": "Slope Sensor Module (CDL)"
+  },
+  {
+    "code": "116",
+    "description": "Integrated Brake Control (CDL)"
+  },
+  {
+    "code": "117",
+    "description": "Transmission Shift Lever Module (CDL)"
+  },
+  {
+    "code": "118",
+    "description": "Paver Burner Control #3 (CDL)"
+  },
+  {
+    "code": "119",
+    "description": "Paver Burner Control #2 (CDL)"
+  },
+  {
+    "code": "121",
+    "description": "Computer Aided Earthmoving System (CAES) (CDL)"
+  },
+  {
+    "code": "122",
+    "description": "Product Link Module (CDL)"
+  },
+  {
+    "code": "123",
+    "description": "Data Link Translation Module (CDL)"
+  },
+  {
+    "code": "124",
+    "description": "Theft Deterrent Module (CDL)"
+  },
+  {
+    "code": "125",
+    "description": "Caterpillar ® Monitoring System #3 (CDL)"
+  },
+  {
+    "code": "126",
+    "description": "System Master Control Module (CDL)"
+  },
+  {
+    "code": "127",
+    "description": "Data Link Translation Module #2 (CDL)"
+  },
+  {
+    "code": "129",
+    "description": "Training Aid #1 (CDL)"
+  },
+  {
+    "code": "130",
+    "description": "Training Aid #2 (CDL)"
+  },
+  {
+    "code": "131",
+    "description": "Test Cell Computer (CDL)"
+  },
+  {
+    "code": "132",
+    "description": "Wireless Transceiver (CDL)"
+  },
+  {
+    "code": "133",
+    "description": "Security System Key Reader (CDL)"
+  },
+  {
+    "code": "134",
+    "description": "Object Detection System Control Module (CDL)"
+  },
+  {
+    "code": "137",
+    "description": "Grade Slope Display #1 (CDL)"
+  },
+  {
+    "code": "138",
+    "description": "Grade Slope Display #2 (CDL)"
+  },
+  {
+    "code": "139",
+    "description": "Grade Slope Display #3 (CDL)"
+  },
+  {
+    "code": "140",
+    "description": "Grade Slope Display #4(CDL)"
+  },
+  {
+    "code": "141",
+    "description": "Grade Slope Display #5 (CDL)"
+  },
+  {
+    "code": "142",
+    "description": "Grade Slope Display #6 (CDL)"
+  },
+  {
+    "code": "145",
+    "description": "Electronic Implement Control #2 (CDL)"
+  },
+  {
+    "code": "146",
+    "description": "Transmission Control #2 (CDL)"
+  },
+  {
+    "code": "147",
+    "description": "Electronic Implement Control #3 (CDL)"
+  },
+  {
+    "code": "148",
+    "description": "Particulate Matter Control (CDL)"
+  },
+  {
+    "code": "149",
+    "description": "Engine Aftertreatment Control #1 (CDL)"
+  },
+  {
+    "code": "150",
+    "description": "Steering Control Module (CDL)"
+  },
+  {
+    "code": "151",
+    "description": "Engine Aftertreatment Control #2 (CDL)"
+  },
+  {
+    "code": "153",
+    "description": "Alarm Control #1 (CDL)"
+  },
+  {
+    "code": "154",
+    "description": "Alarm Control #2 (CDL)"
+  },
+  {
+    "code": "155",
+    "description": "Alarm Control #3 (CDL)"
+  },
+  {
+    "code": "156",
+    "description": "Operator Station #1 Module (CDL)"
+  },
+  {
+    "code": "157",
+    "description": "Operator Station #2 Module (CDL)"
+  },
+  {
+    "code": "161",
+    "description": "Communication Gateway #1 (CDL)"
+  },
+  {
+    "code": "162",
+    "description": "Communication Gateway #2 (CDL)"
+  },
+  {
+    "code": "163",
+    "description": "Communication Gateway #3 (CDL)"
+  },
+  {
+    "code": "164",
+    "description": "Communication Gateway #4 (CDL)"
+  },
+  {
+    "code": "169",
+    "description": "Motor Control #1 (CDL)"
+  },
+  {
+    "code": "170",
+    "description": "Motor Control #2 (CDL)"
+  },
+  {
+    "code": "177",
+    "description": "Engine Aftertreatment Control #3 (CDL)"
+  },
+  {
+    "code": "178",
+    "description": "Engine Aftertreatment Control #4 (CDL)"
+  },
+  {
+    "code": "179",
+    "description": "Engine Aftertreatment Control #5 (CDL)"
+  },
+  {
+    "code": "254",
+    "description": "Flashing ECM (CDL)"
+  },
+  {
+    "code": "255",
+    "description": "Blank ECM (CDL)"
+  },
+  {
+    "code": "256",
+    "description": "Monitoring System (J1939)"
+  },
+  {
+    "code": "257",
+    "description": "Bridge Display System (J1939)"
+  },
+  {
+    "code": "258",
+    "description": "Port Wing Station Display System (J1939)"
+  },
+  {
+    "code": "259",
+    "description": "Starboard Wing Station Display System (J1939)"
+  },
+  {
+    "code": "260",
+    "description": "Tower Display System (J1939)"
+  },
+  {
+    "code": "261",
+    "description": "Engine Room Display System (J1939)"
+  },
+  {
+    "code": "262",
+    "description": "Aft Station Display System (J1939)"
+  },
+  {
+    "code": "263",
+    "description": "Engine Control (J1939)"
+  },
+  {
+    "code": "264",
+    "description": "Powertrain Control (J1939)"
+  },
+  {
+    "code": "265",
+    "description": "Operator Input Module (J1939)"
+  },
+  {
+    "code": "266",
+    "description": "Fly Bridge Display System (J1939)"
+  },
+  {
+    "code": "267",
+    "description": "Bow Station Display System (J1939)"
+  },
+  {
+    "code": "268",
+    "description": "Left Laser Receiver (J1939)"
+  },
+  {
+    "code": "269",
+    "description": "Right Laser Receiver (J1939)"
+  },
+  {
+    "code": "270",
+    "description": "Left Electronic Mast (J1939)"
+  },
+  {
+    "code": "271",
+    "description": "Right Electronic Mast (J1939)"
+  },
+  {
+    "code": "272",
+    "description": "Implement Control Valve Module (J1939)"
+  },
+  {
+    "code": "273",
+    "description": "Power Management Module (J1939)"
+  },
+  {
+    "code": "274",
+    "description": "Position Display System (J1939)"
+  },
+  {
+    "code": "275",
+    "description": "Genset Control #1 (J1939)"
+  },
+  {
+    "code": "276",
+    "description": "Genset Control #2 (J1939)"
+  },
+  {
+    "code": "277",
+    "description": "Genset Control #3 (J1939)"
+  },
+  {
+    "code": "278",
+    "description": "Genset Control #4 (J1939)"
+  },
+  {
+    "code": "279",
+    "description": "Alarm Module #1 (J1939)"
+  },
+  {
+    "code": "280",
+    "description": "Alarm Module #2 (J1939)"
+  },
+  {
+    "code": "281",
+    "description": "Alarm Module #3 (J1939)"
+  },
+  {
+    "code": "282",
+    "description": "Digital Voltage Regulator (J1939)"
+  },
+  {
+    "code": "283",
+    "description": "Temperature Sensing Module #1 (J1939)"
+  },
+  {
+    "code": "284",
+    "description": "Temperature Sensing Module #2 (J1939)"
+  },
+  {
+    "code": "285",
+    "description": "Temperature Sensing Module #3 (J1939)"
+  },
+  {
+    "code": "286",
+    "description": "Discrete I/O Module #1 (J1939)"
+  },
+  {
+    "code": "287",
+    "description": "Power Electronics Module (J1939)"
+  },
+  {
+    "code": "288",
+    "description": "Discrete I/O Module #2 (J1939)"
+  },
+  {
+    "code": "289",
+    "description": "Discrete I/O Module #3 (J1939)"
+  },
+  {
+    "code": "290",
+    "description": "Discrete I/O Module #4 (J1939)"
+  },
+  {
+    "code": "291",
+    "description": "Left Sonic Receiver (J1939)"
+  },
+  {
+    "code": "292",
+    "description": "Right Sonic Receiver (J1939)"
+  },
+  {
+    "code": "293",
+    "description": "Machine Inclination Sensing Module (J1939)"
+  },
+  {
+    "code": "294",
+    "description": "Blade Inclination Sensing Module (J1939)"
+  },
+  {
+    "code": "295",
+    "description": "Blade Rotation Sensing Module (J1939)"
+  },
+  {
+    "code": "296",
+    "description": "Diagnostic Module (J1939)"
+  },
+  {
+    "code": "297",
+    "description": "Transmission (J1939)"
+  },
+  {
+    "code": "298",
+    "description": "Electro-hydraulic Control Module (J1939)"
+  },
+  {
+    "code": "299",
+    "description": "Machine Control Module (J1939)"
+  },
+  {
+    "code": "300",
+    "description": "Operator Station #1 Module (J1939)"
+  },
+  {
+    "code": "301",
+    "description": "Operator Station #2 Module (J1939)"
+  },
+  {
+    "code": "302",
+    "description": "Generator Power Inverter Controller (J1939)"
+  },
+  {
+    "code": "303",
+    "description": "Motor Power Inverter Controller (J1939)"
+  },
+  {
+    "code": "304",
+    "description": "Graphical Display Module #1 (J1939)"
+  },
+  {
+    "code": "305",
+    "description": "Graphical Display Module #2 (J1939)"
+  },
+  {
+    "code": "306",
+    "description": "Graphical Display Module #3 (J1939)"
+  },
+  {
+    "code": "307",
+    "description": "Graphical Display Module #4 (J1939)"
+  },
+  {
+    "code": "308",
+    "description": "Graphical Display Module #5 (J1939)"
+  },
+  {
+    "code": "309",
+    "description": "Graphical Display Module #6 (J1939)"
+  },
+  {
+    "code": "310",
+    "description": "Graphical Display Module #7 (J1939)"
+  },
+  {
+    "code": "311",
+    "description": "Graphical Display Module #8 (J1939)"
+  },
+  {
+    "code": "312",
+    "description": "Operator Control Panel (OCP) (J1939)"
+  },
+  {
+    "code": "313",
+    "description": "Heating Element Control (J1939)"
+  },
+  {
+    "code": "314",
+    "description": "Seat Control (J1939)"
+  },
+  {
+    "code": "315",
+    "description": "Suspension System Control (J1939)"
+  },
+  {
+    "code": "316",
+    "description": "Seat Belt Control (J1939)"
+  },
+  {
+    "code": "317",
+    "description": "Payload Control Module (J1939)"
+  },
+  {
+    "code": "318",
+    "description": "Tire Monitoring Control (J1939)"
+  },
+  {
+    "code": "319",
+    "description": "Fuel Consumption Monitor (J1939)"
+  },
+  {
+    "code": "320",
+    "description": "Alarm Module #4 (J1939)"
+  },
+  {
+    "code": "321",
+    "description": "Alarm Module #5 (J1939)"
+  },
+  {
+    "code": "322",
+    "description": "Alarm Module #6 (J1939)"
+  },
+  {
+    "code": "323",
+    "description": "Alarm Module #7 (J1939)"
+  },
+  {
+    "code": "324",
+    "description": "Alarm Module #8 (J1939)"
+  },
+  {
+    "code": "325",
+    "description": "Genset Control #5 (J1939)"
+  },
+  {
+    "code": "326",
+    "description": "Temperature Sensing Module #4 (J1939)"
+  },
+  {
+    "code": "327",
+    "description": "Temperature Sensing Module #5 (J1939)"
+  },
+  {
+    "code": "328",
+    "description": "Temperature Sensing Module #6 (J1939)"
+  },
+  {
+    "code": "329",
+    "description": "Temperature Sensing Module #7 (J1939)"
+  },
+  {
+    "code": "330",
+    "description": "Temperature Sensing Module #8 (J1939)"
+  },
+  {
+    "code": "331",
+    "description": "All-Wheel Drive Control (J1939)"
+  },
+  {
+    "code": "336",
+    "description": "Active Noise Reduction Module (J1939)"
+  },
+  {
+    "code": "339",
+    "description": "Aftertreatment Diesel Exhaust Fluid Controller #1 (J1939)"
+  },
+  {
+    "code": "340",
+    "description": "Aftertreatment Diesel Exhaust Fluid Controller #2 (J1939)"
+  },
+  {
+    "code": "341",
+    "description": "Engine Aftertreatment Control #1 (J1939)"
+  },
+  {
+    "code": "342",
+    "description": "Engine Control #2 (J1939)"
+  },
+  {
+    "code": "343",
+    "description": "Engine Control #3 (J1939)"
+  },
+  {
+    "code": "344",
+    "description": "Engine Control #4 (J1939)"
+  },
+  {
+    "code": "345",
+    "description": "Engine Control #5 (J1939)"
+  },
+  {
+    "code": "346",
+    "description": "Engine Control #6 (J1939)"
+  },
+  {
+    "code": "347",
+    "description": "Engine Control #7 (J1939)"
+  },
+  {
+    "code": "348",
+    "description": "Engine Control #8 (J1939)"
+  },
+  {
+    "code": "349",
+    "description": "Engine Control #9 (J1939)"
+  },
+  {
+    "code": "350",
+    "description": "Engine Control #10 (J1939)"
+  },
+  {
+    "code": "352",
+    "description": "Coolant Temperature Control Module (J1939)"
+  },
+  {
+    "code": "353",
+    "description": "Aftercooler Coolant Temperature Control Module (J1939)"
+  },
+  {
+    "code": "357",
+    "description": "Aftertreatment Diesel Exhaust Fluid Controller #3 (J1939)"
+  },
+  {
+    "code": "358",
+    "description": "Aftertreatment Diesel Exhaust Fluid Controller #4 (J1939)"
+  },
+  {
+    "code": "359",
+    "description": "Aftertreatment Diesel Exhaust Fluid Controller #5 (J1939)"
+  },
+  {
+    "code": "368",
+    "description": "Machine Target Tracking Sensor (J1939)"
+  },
+  {
+    "code": "369",
+    "description": "Object Detection System Control Module (J1939)"
+  },
+  {
+    "code": "373",
+    "description": "Position Display System #2 (J1939)"
+  },
+  {
+    "code": "374",
+    "description": "Engine Aftertreatment Control #2 (J1939)"
+  },
+  {
+    "code": "374",
+    "description": "Engine Aftertreatment Control #3 (J1939)"
+  },
+  {
+    "code": "376",
+    "description": "Engine Aftertreatment Control #4 (J1939)"
+  },
+  {
+    "code": "377",
+    "description": "Engine Aftertreatment Control #5 (J1939)"
+  },
+  {
+    "code": "384",
+    "description": "Motor Control #1 (J1939)"
+  },
+  {
+    "code": "385",
+    "description": "Motor Control #2 (J1939)"
+  },
+  {
+    "code": "389",
+    "description": "Transmission/Chassis Control (J1939)"
+  },
+  {
+    "code": "390",
+    "description": "Chassis Control Module (J1939)"
+  },
+  {
+    "code": "391",
+    "description": "Steering Control Module (J1939)"
+  },
+  {
+    "code": "392",
+    "description": "Brake Control (J1939)"
+  },
+  {
+    "code": "400",
+    "description": "Communication Gateway #1 (J1939)"
+  },
+  {
+    "code": "401",
+    "description": "Communication Gateway #2 (J1939)"
+  },
+  {
+    "code": "403",
+    "description": "Communication Gateway #4 (J1939)"
+  },
+  {
+    "code": "405",
+    "description": "Predictive Analysis System (PAS) Module (J1939)"
+  },
+  {
+    "code": "416",
+    "description": "Instrument Cluster (J1939)"
+  },
+  {
+    "code": "421",
+    "description": "Input/Output Module (J1939)"
+  },
+  {
+    "code": "432",
+    "description": "Electronic Implement Control #2 (J1939)"
+  },
+  {
+    "code": "433",
+    "description": "Electronic Implement Control #3 (J1939)"
+  },
+  {
+    "code": "434",
+    "description": "Electronic Implement Control #1 (J1939)"
+  },
+  {
+    "code": "435",
+    "description": "Electronic Implement Control #4 (J1939)"
+  },
+  {
+    "code": "436",
+    "description": "Security System (J1939)"
+  },
+  {
+    "code": "437",
+    "description": "ARD Air Valve Controller (J1939)"
+  },
+  {
+    "code": "438",
+    "description": "Accessory Power Converter (J1939)"
+  },
+  {
+    "code": "439",
+    "description": "Water Pump Control Module (J1939)"
+  },
+  {
+    "code": "440",
+    "description": "Air Conditioner Compressor Communication Gateway (J1939)"
+  },
+  {
+    "code": "441",
+    "description": "Power Converter Interface Module (J1939)"
+  },
+  {
+    "code": "442",
+    "description": "Engine Sensing Module #1 (J1939)"
+  },
+  {
+    "code": "443",
+    "description": "Engine Sensing Module #2 (J1939)"
+  },
+  {
+    "code": "444",
+    "description": "EGR Valve Controller (J1939)"
+  },
+  {
+    "code": "445",
+    "description": "Particulate Matter Control (J1939)"
+  },
+  {
+    "code": "446",
+    "description": "Engine Back Pressure Valve Controller (J1939)"
+  },
+  {
+    "code": "448",
+    "description": "Motor Control #3 (J1939)"
+  },
+  {
+    "code": "449",
+    "description": "Motor Control #4 (J1939)"
+  },
+  {
+    "code": "450",
+    "description": "Motor Control #5 (J1939)"
+  },
+  {
+    "code": "451",
+    "description": "Motor Control #6 (J1939)"
+  },
+  {
+    "code": "452",
+    "description": "Motor Control #7 (J1939)"
+  },
+  {
+    "code": "453",
+    "description": "Motor Control #8 (J1939)"
+  },
+  {
+    "code": "464",
+    "description": "Grade Slope Control (J1939)"
+  },
+  {
+    "code": "465",
+    "description": "Grade Control (J1939)"
+  },
+  {
+    "code": "512",
+    "description": "Shaft Slip Control Module (J1939)"
+  },
+  {
+    "code": "544",
+    "description": "Blank 3rd Party Control Module (J1939)"
+  },
+  {
+    "code": "768",
+    "description": "Machine Control #2 (J1939)"
+  },
+  {
+    "code": "816",
+    "description": "System Master Control Module (J1939)"
+  },
+  {
+    "code": "1024",
+    "description": "Security System Keypad (J1939)"
+  }
+]
